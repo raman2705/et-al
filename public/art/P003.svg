@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Bees can learn things they cannot figure out alone">
+<defs><clipPath id="bee3"><ellipse cx="108" cy="62" rx="22" ry="15"/></clipPath></defs>
+<ellipse cx="120" cy="180" rx="74" ry="6" fill="#000000" opacity="0.12"/>
+<rect x="60" y="110" width="120" height="66" rx="8" fill="#3D7DD8"/>
+<rect x="150" y="112" width="28" height="62" rx="6" fill="#2F68BC"/>
+<rect x="54" y="98" width="132" height="20" rx="6" fill="#E5534B"/>
+<rect x="56" y="112" width="128" height="6" rx="3" fill="#C9433C"/>
+<circle cx="112" cy="142" r="11" fill="#1F3F75"/>
+<ellipse cx="100" cy="46" rx="14" ry="9" fill="#FFFFFF" opacity="0.85" transform="rotate(-20 100 46)"/>
+<ellipse cx="116" cy="44" rx="14" ry="9" fill="#FFFFFF" opacity="0.85" transform="rotate(20 116 44)"/>
+<polygon points="86,62 80,60 86,58" fill="#2B2B2B"/>
+<ellipse cx="108" cy="62" rx="22" ry="15" fill="#F7C948"/>
+<g clip-path="url(#bee3)" fill="#2B2B2B"><rect x="96" y="44" width="6" height="36"/><rect x="108" y="44" width="6" height="36"/></g>
+<circle cx="130" cy="62" r="10" fill="#2B2B2B"/><circle cx="133" cy="59" r="2" fill="#FFFFFF"/>
+<g transform="translate(150 60) scale(0.7)">
+<ellipse cx="22" cy="10" rx="14" ry="9" fill="#FFFFFF" opacity="0.85" transform="rotate(-20 22 10)"/>
+<ellipse cx="38" cy="8" rx="14" ry="9" fill="#FFFFFF" opacity="0.85" transform="rotate(20 38 8)"/>
+<ellipse cx="30" cy="26" rx="22" ry="15" fill="#F7C948"/>
+<rect x="20" y="12" width="6" height="28" fill="#2B2B2B"/><rect x="32" y="12" width="6" height="28" fill="#2B2B2B"/>
+<circle cx="52" cy="26" r="10" fill="#2B2B2B"/>
+</g>
+</svg>

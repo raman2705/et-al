@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "P001",
+    "headline": "Pigeons can tell Monet from Picasso",
+    "hook": "Art galleries might be more interesting to pigeons than you think.",
+    "short_summary": "Researchers trained pigeons to distinguish paintings by Monet from those by Picasso. The birds subsequently sorted unfamiliar paintings by the same artists and showed similar responses to works by some other painters. The experiment suggests that visual categorisation does not require human knowledge of art history or artistic intention.",
+    "deeper_explanation": "Imagine being shown two collections of paintings without knowing anything about their creators. Could you learn which collection a new painting belongs to? The pigeons in this experiment did something comparable. Their training involved distinguishing pictures, after which researchers introduced images the birds had not encountered before. Some of the learned distinctions extended to other painters. Turning Monet images upside down interfered with discrimination, whereas turning Picasso images upside down did not. This difference offers a clue that the birds may have relied on different visual features for the two groups. The intriguing question is not whether pigeons appreciate art, but how a visual system discovers recurring patterns without needing words for them.",
+    "key_findings": [
+      "Birds distinguished unfamiliar works after training",
+      "Inversion affected the two painting groups differently"
+    ],
+    "why_it_matters": "Art becomes an unexpected test of visual abstraction.",
+    "research_methodology": "Laboratory discrimination training using colour slides, followed by generalisation and inversion tests.",
+    "evidence": {
+      "design": "lab_experiment",
+      "subjects": "animals",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Learned discrimination does not establish aesthetic appreciation",
+      "The exact features driving categorisation are not established by the abstract"
+    ],
+    "original_paper_title": "Pigeons’ discrimination of paintings by Monet and Picasso",
+    "authors": [
+      "Shigeru Watanabe",
+      "Junko Sakamoto",
+      "Masumi Wakita"
+    ],
+    "publication_year": 1995,
+    "publication_venue": "Journal of the Experimental Analysis of Behavior",
+    "doi": "10.1901/jeab.1995.63-165",
+    "original_paper_url": "https://doi.org/10.1901/jeab.1995.63-165",
+    "open_access_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/",
+    "topic_tags": [
+      "Animal cognition"
+    ],
+    "subtopic_tags": [
+      "Visual perception",
+      "Categorisation",
+      "Art"
+    ],
+    "family": "animals_nature",
+    "discovery_modes": [
+      "Rabbit Holes",
+      "Surprise Me"
+    ],
+    "modes": [
+      "who",
+      "rabbit"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "Can birds distinguish other visual styles?",
+      "Do humans and birds use similar image features?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "A pigeon facing two abstract gallery canvases; original illustrations, not actual experimental stimuli.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/16812755/",
+      "https://doi.org/10.1901/jeab.1995.63-165",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P002",
+    "headline": "Why do wombats poop cubes?",
+    "hook": "A soft intestine can manufacture remarkably sharp corners.",
+    "short_summary": "Bare-nosed wombats produce cube-shaped droppings, a peculiar challenge for biomechanics. Researchers examined intestinal tissue and modelled how sections with different stiffness contract. Their results suggest that the unusual geometry emerges inside the intestine itself, through the unequal mechanical behaviour of its walls rather than a square external opening.",
+    "deeper_explanation": "A cube seems like something that should come out of a rigid mould, not a flexible biological tube. The researchers approached this puzzle by examining where the distinctive shape develops and how the surrounding tissue behaves mechanically. The final portion of the intestine contained the forming cubes, and the intestinal wall was not equally thick or stiff around its circumference. A simplified mathematical ring with alternating mechanical properties reproduced the emergence of corners under repeated contraction. This connects animal digestion to the engineering problem of producing angular shapes from soft materials. It also illustrates why the properties of a material can be just as important as the shape of the machinery that moves it.",
+    "key_findings": [
+      "Cubes form near the end of the intestine",
+      "Unequal stiffness and contraction can produce corners in a model"
+    ],
+    "why_it_matters": "An unusual animal trait reveals principles of soft-material manufacturing.",
+    "research_methodology": "Dissection, tissue microscopy, tensile testing and numerical modelling.",
+    "evidence": {
+      "design": "lab_and_modelling",
+      "subjects": "animals",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "The model represents one proposed mechanism",
+      "Potential engineering applications were not demonstrated"
+    ],
+    "original_paper_title": "Intestines of non-uniform stiffness mold the corners of wombat feces",
+    "authors": [
+      "Patricia J Yang",
+      "Alexander B Lee",
+      "Miles Chan",
+      "Michael Kowalski",
+      "Kelly Qiu",
+      "Christopher Waid",
+      "Gabriel Cervantes",
+      "Benjamin Magondu",
+      "Morgan Biagioni",
+      "Larry Vogelnest",
+      "Alynn Martin",
+      "Ashley Edwards",
+      "Scott Carver",
+      "David L Hu"
+    ],
+    "publication_year": 2021,
+    "publication_venue": "Soft Matter",
+    "doi": "10.1039/d0sm01230k",
+    "original_paper_url": "https://doi.org/10.1039/d0sm01230k",
+    "open_access_full_text_url": null,
+    "topic_tags": [
+      "Biomechanics"
+    ],
+    "subtopic_tags": [
+      "Digestion",
+      "Soft materials"
+    ],
+    "family": "animals_nature",
+    "discovery_modes": [
+      "Rabbit Holes",
+      "Surprise Me"
+    ],
+    "modes": [
+      "who",
+      "why"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "Can soft robots make angular objects?",
+      "Why might cube-shaped droppings be useful?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "Wombat silhouette beside a playful cross-section and rounded cubes.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33289747/",
+      "https://doi.org/10.1039/d0sm01230k"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P003",
+    "headline": "Bees can learn things they cannot figure out alone",
+    "hook": "A tiny puzzle box reveals the power of learning from others.",
+    "short_summary": "Bumblebees watched trained companions open a food puzzle requiring two actions. Five of fifteen observers acquired the complete sequence, while untrained bees failed to solve it independently during extended exposure. The result suggests that social learning can unlock behaviours that are exceptionally difficult for individual insects to discover unaided.",
+    "deeper_explanation": "The puzzle was designed so that the first action did not immediately deliver food. Even the bees trained to demonstrate the solution initially needed an extra reward to learn that action. Once training was complete, the extra reward was removed. Some observers then acquired the entire sequence without ever receiving that intermediate reward. Bees without skilled companions had no comparable success during the observation period. The study addresses a larger evolutionary question: can animals inherit useful behavioural knowledge that they would struggle to invent themselves? It provides evidence for one ingredient of cumulative culture, but not for generations of bees progressively refining inventions in nature. That distinction makes the experiment particularly interesting rather than less impressive.",
+    "key_findings": [
+      "Five of fifteen observers learned the sequence",
+      "Independent controls failed despite exposure lasting up to 24 days"
+    ],
+    "why_it_matters": "Social transmission may support complex behaviour even in insects.",
+    "research_methodology": "Controlled two-step puzzle-box experiments with trained demonstrators and naive observers and controls.",
+    "evidence": {
+      "design": "lab_experiment",
+      "subjects": "animals",
+      "sample": "15 observer bees",
+      "sample_status": "from_entry"
+    },
+    "limitations": [
+      "Laboratory task and small observer sample",
+      "Failure within the experiment is not proof of absolute impossibility",
+      "No demonstration of cumulative culture in wild colonies"
+    ],
+    "original_paper_title": "Bumblebees socially learn behaviour too complex to innovate alone",
+    "authors": [
+      "Alice D Bridges",
+      "Amanda Royka",
+      "Tara Wilson",
+      "Charlotte Lockwood",
+      "Jasmin Richter",
+      "Mikko Juusola",
+      "Lars Chittka"
+    ],
+    "publication_year": 2024,
+    "publication_venue": "Nature",
+    "doi": "10.1038/s41586-024-07126-4",
+    "original_paper_url": "https://doi.org/10.1038/s41586-024-07126-4",
+    "open_access_full_text_url": "https://www.nature.com/articles/s41586-024-07126-4",
+    "topic_tags": [
+      "Animal behaviour"
+    ],
+    "subtopic_tags": [
+      "Social learning",
+      "Culture"
+    ],
+    "family": "animals_nature",
+    "discovery_modes": [
+      "Counterintuitive",
+      "Rabbit Holes"
+    ],
+    "modes": [
+      "rabbit",
+      "cross"
+    ],
+    "guess": {
+      "question": "Untrained bees watched trained bees open a two-step puzzle box. Did any of the watchers learn the whole trick?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": "Yes",
+      "status": "draft_needs_review"
+    },
+    "related_research_questions": [
+      "How does information spread through insect colonies?",
+      "Can insects improve inherited techniques?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "full_text",
+    "suggested_visual_concept": "Two bees beside a simplified red-and-blue puzzle box.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://www.nature.com/articles/s41586-024-07126-4",
+      "https://doi.org/10.1038/s41586-024-07126-4"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P004",
+    "headline": "What happens when rain hits dry earth?",
+    "hook": "A single raindrop can launch microscopic particles into the air.",
+    "short_summary": "When rain strikes porous ground, the impact can trap tiny bubbles that subsequently release aerosols. Researchers studied droplets falling onto soils and other porous materials to identify the conditions that favour this process. Their work reveals a physical route by which material from the ground becomes airborne during rainfall.",
+    "deeper_explanation": "Rain looks like a downward journey, but at the scale of a single droplet some material travels in the opposite direction. A drop striking a suitable porous surface can generate small bubbles inside the liquid. Their bursting can eject minute droplets into the surrounding air. The researchers investigated how the properties of the surface and the impact itself affect this process, showing that aerosol production is not identical across all surfaces or conditions. This provides a useful physical link to the familiar experience of rain changing the smell of the outdoors. The experiment concerns aerosol generation, however, rather than directly establishing which airborne substances produce a particular smell or how strongly a person perceives it.",
+    "key_findings": [
+      "Droplet impacts on porous surfaces can release aerosols",
+      "Impact and surface characteristics influence aerosol generation"
+    ],
+    "why_it_matters": "Connects rainfall to atmospheric transport and a familiar sensory experience.",
+    "research_methodology": "Controlled droplet impacts on soils and engineering materials; assessment of aerosol generation.",
+    "evidence": {
+      "design": "lab_experiment",
+      "subjects": "physical_system",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Does not directly measure the perception of rain smell",
+      "Laboratory conditions do not represent every natural rainfall event"
+    ],
+    "original_paper_title": "Aerosol generation by raindrop impact on soil",
+    "authors": [
+      "Young Soo Joung",
+      "Cullen R Buie"
+    ],
+    "publication_year": 2015,
+    "publication_venue": "Nature Communications",
+    "doi": "10.1038/ncomms7083",
+    "original_paper_url": "https://doi.org/10.1038/ncomms7083",
+    "open_access_full_text_url": null,
+    "topic_tags": [
+      "Environmental physics"
+    ],
+    "subtopic_tags": [
+      "Aerosols",
+      "Rain"
+    ],
+    "family": "physical_world",
+    "discovery_modes": [
+      "Everyday Science"
+    ],
+    "modes": [
+      "why"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "What molecules create petrichor?",
+      "Can rain transport microbes?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "Macro illustration of a raindrop hitting soil and releasing tiny droplets.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://www.nature.com/articles/ncomms7083",
+      "https://doi.org/10.1038/ncomms7083"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P005",
+    "headline": "The surprisingly difficult physics of breaking spaghetti",
+    "hook": "Breaking a dry noodle neatly in two is a physics problem.",
+    "short_summary": "Dry spaghetti usually breaks into more than two pieces when bent. Researchers combined experiments and mathematical models to investigate how twisting and changing the loading conditions can control this chain of fractures. They demonstrated ways to obtain two pieces, making a familiar kitchen frustration a useful example of material failure.",
+    "deeper_explanation": "The first crack in a bent noodle does not necessarily end the story. The remaining pieces release stored elastic energy, and the resulting motion can trigger additional cracks. This is why simply bending a strand often produces a shower of fragments. The researchers investigated whether a different distribution of mechanical stress could interrupt that cascade. They tested twisting and controlled changes in loading, comparing the outcomes with theoretical predictions. Both approaches could produce a single break under suitable conditions. The significance extends beyond pasta: elongated brittle structures occur throughout engineering and biology. Understanding the dynamics that follow the first fracture may help researchers reason about when damage spreads and when it stops.",
+    "key_findings": [
+      "Twisting can enable controlled two-piece fracture",
+      "A second loading protocol also achieved binary fracture"
+    ],
+    "why_it_matters": "A kitchen object provides an accessible model of structural failure.",
+    "research_methodology": "Controlled rod-fracture experiments, numerical modelling and analytical scaling.",
+    "evidence": {
+      "design": "lab_and_modelling",
+      "subjects": "physical_system",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Results concern brittle elastic rods under specified loading conditions",
+      "Applications to other materials require separate validation"
+    ],
+    "original_paper_title": "Controlling fracture cascades through twisting and quenching",
+    "authors": [
+      "Ronald H Heisser",
+      "Vishal P Patil",
+      "Norbert Stoop",
+      "Emmanuel Villermaux",
+      "Jörn Dunkel"
+    ],
+    "publication_year": 2018,
+    "publication_venue": "PNAS",
+    "doi": "10.1073/pnas.1802831115",
+    "original_paper_url": "https://doi.org/10.1073/pnas.1802831115",
+    "open_access_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6126751/",
+    "topic_tags": [
+      "Physics"
+    ],
+    "subtopic_tags": [
+      "Fracture mechanics",
+      "Materials"
+    ],
+    "family": "physical_world",
+    "discovery_modes": [
+      "Everyday Science",
+      "Rabbit Holes"
+    ],
+    "modes": [
+      "why",
+      "who"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "Why do cracks propagate?",
+      "Can twisting prevent damage in other materials?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "full_text",
+    "suggested_visual_concept": "Two spaghetti strands, one fragmenting and one breaking neatly.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/30104353/",
+      "https://doi.org/10.1073/pnas.1802831115",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6126751/"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P006",
+    "headline": "People were more likely to report lost wallets when they contained money",
+    "hook": "More money did not mean less honesty in this experiment.",
+    "short_summary": "Researchers handed in over seventeen thousand wallets at institutions across forty countries, varying the amount of money inside. Recipients were generally more likely to contact the supposed owner when a wallet contained more money. The result runs against a simple prediction that larger financial temptation necessarily produces more dishonest behaviour.",
+    "deeper_explanation": "A lost wallet creates a conflict between personal gain and another person’s interests. To study this conflict outside a laboratory, researchers delivered wallets to employees at various institutions and tracked whether the apparent owner was contacted. Changing the amount of cash allowed them to test whether the financial stakes affected behaviour. Across almost all countries, the response went in the opposite direction from the prediction that more money should encourage keeping it. Further evidence collected by the researchers suggested that concern for the owner and discomfort with thinking of oneself as a thief could help explain the pattern. Those explanations are not the same as directly observing people’s private motives, but they make the finding a useful challenge to overly simple economic models.",
+    "key_findings": [
+      "Over 17,000 wallets across 355 cities in 40 countries",
+      "Contact rates generally rose with money inside"
+    ],
+    "why_it_matters": "Economic incentives interact with identity and social concern.",
+    "research_methodology": "Multicountry field experiment varying wallet contents and measuring owner contact.",
+    "evidence": {
+      "design": "field_experiment",
+      "subjects": "humans",
+      "sample": "17,000+ wallets, 355 cities, 40 countries",
+      "sample_status": "from_entry"
+    },
+    "limitations": [
+      "Contacting an owner is the measured outcome, not a complete account of wallet return",
+      "The setting involved institutional recipients, not every kind of finder",
+      "Motivational explanations are not directly observed"
+    ],
+    "original_paper_title": "Civic honesty around the globe",
+    "authors": [
+      "Alain Cohn",
+      "Michel André Maréchal",
+      "David Tannenbaum",
+      "Christian Lukas Zünd"
+    ],
+    "publication_year": 2019,
+    "publication_venue": "Science",
+    "doi": "10.1126/science.aau8712",
+    "original_paper_url": "https://doi.org/10.1126/science.aau8712",
+    "open_access_full_text_url": null,
+    "topic_tags": [
+      "Behavioural economics"
+    ],
+    "subtopic_tags": [
+      "Honesty",
+      "Social norms"
+    ],
+    "family": "society_behaviour",
+    "discovery_modes": [
+      "Counterintuitive",
+      "Surprise Me"
+    ],
+    "modes": [
+      "myth"
+    ],
+    "guess": {
+      "question": "Researchers handed in lost wallets with more or less cash inside. Did more money mean more owners got contacted, or fewer?",
+      "options": [
+        "More",
+        "Fewer"
+      ],
+      "answer": "More",
+      "status": "draft_needs_review"
+    },
+    "related_research_questions": [
+      "How does anonymity affect honesty?",
+      "Does the value of an object change moral decisions?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "An open wallet with banknotes beside a return-contact icon.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31221770/",
+      "https://doi.org/10.1126/science.aau8712"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P007",
+    "headline": "The marshmallow test was never the whole story",
+    "hook": "Waiting for a treat does not determine a child’s future.",
+    "short_summary": "A conceptual replication of the famous marshmallow study found a weaker relationship between preschool waiting and later academic achievement than earlier research had reported. Accounting for family circumstances, cognitive ability and home environment reduced the association further. Links with later behavioural outcomes were generally smaller and rarely statistically significant.",
+    "deeper_explanation": "The marshmallow test became a popular shorthand for the idea that childhood self-control predicts success. The original research was more conditional than that slogan implies, and this later study tested the relationship in a different sample. Children who waited longer tended to have higher later achievement, but the association shrank considerably when researchers considered other characteristics measured earlier in life. This matters because a child who waits longer may also differ in resources, experiences or cognitive skills. A statistical prediction does not establish that teaching children to wait will cause better grades. The study is a useful example of how replication and adjustment for background variables can refine a compelling scientific story without necessarily erasing every part of it.",
+    "key_findings": [
+      "Achievement association was weaker than in earlier studies",
+      "Adjustment reduced the association substantially",
+      "Behavioural links were rarely significant"
+    ],
+    "why_it_matters": "Shows why replication matters and why prediction is not causation.",
+    "research_methodology": "Longitudinal conceptual replication using statistical adjustment for family and child characteristics.",
+    "evidence": {
+      "design": "observational",
+      "subjects": "humans",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Observational associations cannot establish the causal effect of waiting",
+      "Different samples and task conditions complicate direct comparisons"
+    ],
+    "original_paper_title": "Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
+    "authors": [
+      "Tyler W Watts",
+      "Greg J Duncan",
+      "Haonan Quan"
+    ],
+    "publication_year": 2018,
+    "publication_venue": "Psychological Science",
+    "doi": "10.1177/0956797618761661",
+    "original_paper_url": "https://doi.org/10.1177/0956797618761661",
+    "open_access_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075/",
+    "topic_tags": [
+      "Psychology"
+    ],
+    "subtopic_tags": [
+      "Self-regulation",
+      "Replication"
+    ],
+    "family": "society_behaviour",
+    "discovery_modes": [
+      "Contested Ideas",
+      "Counterintuitive"
+    ],
+    "modes": [
+      "myth"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "How does environmental reliability influence waiting?",
+      "Which childhood measures predict later outcomes?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "A marshmallow beside branching paths labelled environment and self-control.",
+    "competing_evidence": [
+      {
+        "title": "Predicting Adolescent Cognitive and Self-Regulatory Competencies From Preschool Delay of Gratification: Identifying Diagnostic Conditions",
+        "url": "https://scholarworks.smith.edu/psy_facpubs/79/",
+        "year": 1990,
+        "relationship": "Original longitudinal evidence found stronger associations under specific task conditions."
+      }
+    ],
+    "verification_urls": [
+      "https://www.psychologicalscience.org/journals/psychological-science/0956797618761661/",
+      "https://doi.org/10.1177/0956797618761661",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075/"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "contested_interpretation"
+  },
+  {
+    "id": "P008",
+    "headline": "How do people sleep without modern technology?",
+    "hook": "Sunset is not necessarily bedtime, even without electric lighting.",
+    "short_summary": "Researchers measured sleep in three societies in Tanzania, Namibia and Bolivia that live without many features of industrial life. Participants typically fell asleep several hours after sunset and averaged between 5.7 and 7.1 hours of actual sleep. Seasonal and temperature patterns offered clues about how sleep timing is organised.",
+    "deeper_explanation": "It is tempting to imagine that before electric lighting, humans simply went to sleep when the sun disappeared. This investigation examined contemporary communities with different environments and lifestyles from industrial populations. Across the three groups, bedtime usually came well after sunset, and actual sleep duration was shorter than the interval between falling asleep and waking. Sleep also varied with the season, and its timing was associated with the nightly temperature cycle. These observations suggest that light is not the only environmental influence worth studying. They do not reconstruct the sleep of ancient humans directly, nor do they establish that sleeping for six hours is healthy for everyone. The paper instead invites a more nuanced investigation of how environments shape daily rhythms.",
+    "key_findings": [
+      "Average sleep duration ranged from 5.7 to 7.1 hours",
+      "Sleep began around 3.3 hours after sunset on average",
+      "Seasonal variation was observed"
+    ],
+    "why_it_matters": "Challenges simplistic stories about technology and natural sleep.",
+    "research_methodology": "Observational field study measuring sleep patterns and environmental conditions in three populations.",
+    "evidence": {
+      "design": "observational",
+      "subjects": "humans",
+      "sample": "3 societies",
+      "sample_status": "from_entry"
+    },
+    "limitations": [
+      "Contemporary communities are not direct proxies for prehistoric humans",
+      "Observational temperature associations do not establish causation",
+      "Not a recommendation for individual sleep duration"
+    ],
+    "original_paper_title": "Natural Sleep and Its Seasonal Variations in Three Pre-industrial Societies",
+    "authors": [
+      "Gandhi Yetish",
+      "Hillard Kaplan",
+      "Michael Gurven",
+      "Brian Wood",
+      "Herman Pontzer",
+      "Paul R Manger",
+      "Charles Wilson",
+      "Ronald McGregor",
+      "Jerome M Siegel"
+    ],
+    "publication_year": 2015,
+    "publication_venue": "Current Biology",
+    "doi": "10.1016/j.cub.2015.09.046",
+    "original_paper_url": "https://doi.org/10.1016/j.cub.2015.09.046",
+    "open_access_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720388/",
+    "topic_tags": [
+      "Anthropology"
+    ],
+    "subtopic_tags": [
+      "Sleep",
+      "Circadian rhythms"
+    ],
+    "family": "society_behaviour",
+    "discovery_modes": [
+      "Everyday Science",
+      "Counterintuitive"
+    ],
+    "modes": [
+      "why",
+      "myth"
+    ],
+    "guess": {
+      "question": "In three societies living without electric lighting, did people usually fall asleep around sunset?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": "No",
+      "status": "draft_needs_review"
+    },
+    "related_research_questions": [
+      "How does ambient temperature affect sleep?",
+      "How do sleep patterns vary across cultures?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "full_text",
+    "suggested_visual_concept": "A sunset-to-sunrise timeline with a later sleep onset.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0960982215011574",
+      "https://doi.org/10.1016/j.cub.2015.09.046",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720388/"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P009",
+    "headline": "Mice exhibit surprisingly elaborate rescue-like behaviour",
+    "hook": "Unresponsive companions trigger more than ordinary grooming in mice.",
+    "short_summary": "Laboratory mice reacted to unconscious companions with a sequence of increasingly forceful social behaviours. Some actions helped clear the airway and hastened recovery from unconsciousness. Researchers also identified a role for oxytocin-related brain activity, suggesting a biological basis for this particular form of response to an unresponsive social partner.",
+    "deeper_explanation": "Humans often respond to an unconscious person differently from someone who is merely resting. Researchers asked whether laboratory mice make a comparable behavioural distinction. They observed that interactions with unresponsive partners could progress beyond sniffing and grooming, including actions directed at the mouth. These actions were more prominent between familiar mice and stopped when the partner became active. In the experimental setting, they could improve recovery. The researchers also investigated neural systems involved in this response and found that oxytocin signalling was important. The findings offer a window into the evolution of social assistance, but the label rescue-like is deliberate: the experiment does not establish that mice understand emergencies, intend to save lives or possess human concepts of first aid.",
+    "key_findings": [
+      "Unresponsive partners elicited distinctive social actions",
+      "Some actions improved recovery",
+      "Oxytocin-related activity was involved"
+    ],
+    "why_it_matters": "Offers a biological approach to studying the roots of helping.",
+    "research_methodology": "Controlled mouse behavioural experiments and manipulation of oxytocin-related neural signalling.",
+    "evidence": {
+      "design": "lab_experiment",
+      "subjects": "animals",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Animal behaviour does not establish human-like intentions",
+      "Laboratory findings may not generalise to wild populations"
+    ],
+    "original_paper_title": "Reviving-like prosocial behavior in response to unconscious or dead conspecifics in rodents",
+    "authors": [
+      "Wenjian Sun",
+      "Guang-Wei Zhang",
+      "Junxiang J Huang",
+      "Can Tao",
+      "Michelle B Seo",
+      "Huizhong Whit Tao",
+      "Li I Zhang"
+    ],
+    "publication_year": 2025,
+    "publication_venue": "Science",
+    "doi": "10.1126/science.adq2677",
+    "original_paper_url": "https://doi.org/10.1126/science.adq2677",
+    "open_access_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12011203/",
+    "topic_tags": [
+      "Behavioural neuroscience"
+    ],
+    "subtopic_tags": [
+      "Helping behaviour",
+      "Oxytocin"
+    ],
+    "family": "animals_nature",
+    "discovery_modes": [
+      "Surprise Me",
+      "Rabbit Holes"
+    ],
+    "modes": [
+      "who",
+      "rabbit"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "How do animals recognise distress?",
+      "How does familiarity change helping behaviour?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "Two mice, one approaching a resting companion; non-graphic illustration.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39977514/",
+      "https://doi.org/10.1126/science.adq2677",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12011203/"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P010",
+    "headline": "The mysterious objects that look like asteroids but move like comets",
+    "hook": "Some celestial objects betray their nature through their motion alone.",
+    "short_summary": "Astronomers identified seven additional dark comets: small Solar System objects whose motion shows acceleration beyond gravitational predictions, but which lack a detected visible coma. Comparing their sizes and orbits revealed two populations. The discovery complicates the familiar division between rocky asteroids and visibly active icy comets.",
+    "deeper_explanation": "A conventional comet announces itself with material surrounding its nucleus. A dark comet does not offer that obvious visual clue, yet its trajectory can reveal an additional force. One possible explanation is gas escaping from the object at a level that does not create an observable coma. By analysing additional examples, the researchers found that the known dark comets could be grouped according to their sizes and paths through the Solar System. This suggests that objects with superficially similar appearances may have different histories. It also raises questions about how water and other volatile substances travelled through the early Solar System. The discovery does not, by itself, demonstrate that these particular objects supplied Earth with the ingredients for life.",
+    "key_findings": [
+      "Seven additional dark comets were identified",
+      "Orbital and size properties distinguished two populations"
+    ],
+    "why_it_matters": "Reveals a less familiar category between conventional asteroids and comets.",
+    "research_methodology": "Astronomical observations and orbital analysis of nongravitational acceleration, size and orbit.",
+    "evidence": {
+      "design": "observational",
+      "subjects": "physical_system",
+      "sample": "7 newly identified dark comets",
+      "sample_status": "from_entry"
+    },
+    "limitations": [
+      "Outgassing is an interpretation rather than direct detection of a coma",
+      "Population conclusions depend on a limited observed sample"
+    ],
+    "original_paper_title": "Two distinct populations of dark comets delineated by orbits and sizes",
+    "authors": [
+      "Darryl Z Seligman",
+      "Davide Farnocchia",
+      "Marco Micheli",
+      "Olivier R Hainaut",
+      "Henry H Hsieh",
+      "Adina D Feinstein",
+      "Steven R Chesley",
+      "Aster G Taylor",
+      "Joseph Masiero",
+      "Karen J Meech"
+    ],
+    "publication_year": 2024,
+    "publication_venue": "PNAS",
+    "doi": "10.1073/pnas.2406424121",
+    "original_paper_url": "https://doi.org/10.1073/pnas.2406424121",
+    "open_access_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11665882/",
+    "topic_tags": [
+      "Astronomy"
+    ],
+    "subtopic_tags": [
+      "Small bodies",
+      "Orbital mechanics"
+    ],
+    "family": "physical_world",
+    "discovery_modes": [
+      "Rabbit Holes",
+      "Surprise Me"
+    ],
+    "modes": [],
+    "guess": null,
+    "related_research_questions": [
+      "How do astronomers detect invisible outgassing?",
+      "Where did Earth’s water come from?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "full_text",
+    "suggested_visual_concept": "A dark rocky body against a star field with a subtly deflected orbital path.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11665882/",
+      "https://doi.org/10.1073/pnas.2406424121"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P011",
+    "headline": "When AI made experienced programmers slower",
+    "hook": "In one 2025 trial, feeling faster did not mean working faster.",
+    "short_summary": "A randomised study assigned experienced open-source developers real tasks with or without access to early-2025 AI tools. AI access increased completion time by 19 percent even though developers believed it helped. Later research by the same team warns that this historical result should not describe the productivity of newer tools.",
+    "deeper_explanation": "An AI assistant can produce code quickly, but producing code is only part of finishing a software task. This experiment recruited developers already familiar with mature projects and randomly assigned their tasks to conditions permitting or prohibiting AI. The measured slowdown contradicted both expectations and participants’ retrospective impressions. A different experiment involving a simpler programming assignment had previously found a substantial speed benefit, highlighting how much the choice of task matters. In February 2026, the original research team also reported suggestive evidence of improvement with newer tools, while explaining why selection effects made its updated estimates unreliable. The enduring lesson is about measurement: perceived efficiency, benchmark performance and completion time in actual work are different outcomes, and none should automatically substitute for another.",
+    "key_findings": [
+      "Sixteen developers completed 246 tasks",
+      "AI access increased time by 19 percent in this setting",
+      "Participants perceived a speed benefit"
+    ],
+    "why_it_matters": "Demonstrates why measuring real work matters more than relying on impressions.",
+    "research_methodology": "Task-level randomised controlled trial in mature open-source projects.",
+    "evidence": {
+      "design": "randomised_trial",
+      "subjects": "humans",
+      "sample": "16 developers, 246 tasks",
+      "sample_status": "from_entry"
+    },
+    "limitations": [
+      "Preprint status",
+      "Small developer sample and historical tool versions",
+      "Later team update says result is not current",
+      "Not generalisable to every programming task"
+    ],
+    "original_paper_title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "authors": [
+      "Joel Becker",
+      "Nate Rush",
+      "Elizabeth Barnes",
+      "David Rein"
+    ],
+    "publication_year": 2025,
+    "publication_venue": "arXiv",
+    "doi": null,
+    "original_paper_url": "https://arxiv.org/abs/2507.09089",
+    "open_access_full_text_url": "https://arxiv.org/abs/2507.09089",
+    "topic_tags": [
+      "AI and technology"
+    ],
+    "subtopic_tags": [
+      "Software engineering",
+      "Productivity"
+    ],
+    "family": "ai_tech",
+    "discovery_modes": [
+      "Counterintuitive",
+      "Contested Ideas"
+    ],
+    "modes": [
+      "myth"
+    ],
+    "guess": {
+      "question": "Experienced developers did real tasks with and without early-2025 AI tools. Did the AI make them faster or slower?",
+      "options": [
+        "Faster",
+        "Slower"
+      ],
+      "answer": "Slower",
+      "status": "draft_needs_review"
+    },
+    "related_research_questions": [
+      "When does AI reduce total task time?",
+      "How should quality and review costs be measured?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "preprint",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "Two stopwatches beside a coding interface; one labelled perceived, one measured.",
+    "competing_evidence": [
+      {
+        "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+        "url": "https://arxiv.org/abs/2302.06590",
+        "year": 2023,
+        "relationship": "A different controlled programming task found faster completion with AI."
+      },
+      {
+        "title": "We are Changing our Developer Productivity Experiment Design",
+        "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+        "year": 2026,
+        "relationship": "Author update reports suggestive newer speedups but serious selection bias; not peer-reviewed."
+      }
+    ],
+    "verification_urls": [
+      "https://arxiv.org/abs/2507.09089"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "historical_preprint_updated"
+  },
+  {
+    "id": "P012",
+    "headline": "How to convince your brain that a rubber hand is yours",
+    "hook": "Your sense of bodily ownership is surprisingly flexible.",
+    "short_summary": "In a foundational perception experiment, participants experienced touch as though it belonged to an artificial hand. The researchers used the relationship between visible and felt stimulation to investigate how the brain combines sensory information. Their findings helped establish an experimental approach to studying the feeling that a body part belongs to oneself.",
+    "deeper_explanation": "Most of the time, recognising your own hand seems effortless. Yet the brain must combine information about what it sees, what it feels and where it senses the limb to be. The rubber hand illusion makes this ordinarily invisible process available for investigation. A participant sees an artificial hand while their own hand is concealed. Coordinated stimulation of the visible and hidden hands can create an unusual feeling that the artificial hand belongs to the participant. The original report connected this experience to the integration of different senses. Its broader significance lies in making bodily ownership experimentally approachable. It does not mean that everyone experiences the illusion equally, or that one brief experiment provides a complete account of the human sense of self.",
+    "key_findings": [
+      "Touch can be experienced as located on an artificial limb",
+      "Visual, tactile and position information interact"
+    ],
+    "why_it_matters": "A classic experimental paradigm turns bodily identity into a measurable question.",
+    "research_methodology": "Human perceptual illusion experiment combining seen and felt touch, with questionnaire and reaching measures.",
+    "evidence": {
+      "design": "lab_experiment",
+      "subjects": "humans",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Subjective ownership is not identical to all aspects of selfhood",
+      "The accessible abstract does not establish prevalence or individual effect sizes"
+    ],
+    "original_paper_title": "Rubber hands ‘feel’ touch that eyes see",
+    "authors": [
+      "Matthew Botvinick",
+      "Jonathan Cohen"
+    ],
+    "publication_year": 1998,
+    "publication_venue": "Nature",
+    "doi": "10.1038/35784",
+    "original_paper_url": "https://doi.org/10.1038/35784",
+    "open_access_full_text_url": null,
+    "topic_tags": [
+      "Cognitive science"
+    ],
+    "subtopic_tags": [
+      "Body ownership",
+      "Multisensory perception"
+    ],
+    "family": "mind_brain",
+    "discovery_modes": [
+      "Classics",
+      "Counterintuitive"
+    ],
+    "modes": [
+      "origin"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "Can virtual bodies feel like our own?",
+      "How does the brain distinguish self from environment?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_scientific_correspondence",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "A real hand hidden behind a screen and a visible rubber hand being brushed.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://www.nature.com/articles/35784",
+      "https://doi.org/10.1038/35784"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P013",
+    "headline": "Stressed plants make sounds we cannot hear",
+    "hook": "Plants under stress emit airborne clicks beyond human hearing.",
+    "short_summary": "Researchers recorded ultrasonic sounds from plants exposed to dehydration or cutting. The recordings contained information about the plants’ condition, which computational classifiers could use to distinguish different groups. The findings add sound to the set of observable changes associated with plant stress, without establishing that plants deliberately communicate or experience pain.",
+    "deeper_explanation": "A thirsty plant may droop or change colour, but some of its responses are less obvious to human senses. Researchers used microphones capable of detecting ultrasound to investigate whether stressed plants produce airborne sounds. They recorded plants subjected to different conditions and used computational methods to investigate whether the recordings contained recognisable patterns. The sounds carried information about the plant and its state, including in a greenhouse setting. This raises interesting questions about whether organisms with suitable hearing could exploit such cues and whether agriculture could use acoustic monitoring. An informative sound need not be an intentional message: a physical process can reveal the state of an organism without that organism possessing language, awareness or a desire to communicate.",
+    "key_findings": [
+      "Stressed plants emitted detectable ultrasound",
+      "Sound patterns contained information about plant condition"
+    ],
+    "why_it_matters": "Introduces acoustic monitoring as a way to investigate plant physiology.",
+    "research_methodology": "Ultrasonic recordings of stressed and control plants; computational classification and greenhouse recordings.",
+    "evidence": {
+      "design": "lab_experiment",
+      "subjects": "plants",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Does not demonstrate plant consciousness or pain",
+      "Does not establish that animals use these signals in nature"
+    ],
+    "original_paper_title": "Sounds emitted by plants under stress are airborne and informative",
+    "authors": [
+      "Itzhak Khait",
+      "Ohad Lewin-Epstein",
+      "Raz Sharon",
+      "Kfir Saban",
+      "Revital Goldstein",
+      "Yehuda Anikster",
+      "Yarden Zeron",
+      "Chen Agassy",
+      "Shaked Nizan",
+      "Gayl Sharabi",
+      "Ran Perelman",
+      "Arjan Boonman",
+      "Nir Sade",
+      "Yossi Yovel",
+      "Lilach Hadany"
+    ],
+    "publication_year": 2023,
+    "publication_venue": "Cell",
+    "doi": "10.1016/j.cell.2023.03.009",
+    "original_paper_url": "https://doi.org/10.1016/j.cell.2023.03.009",
+    "open_access_full_text_url": "https://www.sciencedirect.com/science/article/pii/S0092867423002623",
+    "topic_tags": [
+      "Plant biology"
+    ],
+    "subtopic_tags": [
+      "Bioacoustics",
+      "Stress physiology"
+    ],
+    "family": "animals_nature",
+    "discovery_modes": [
+      "Rabbit Holes",
+      "Surprise Me"
+    ],
+    "modes": [
+      "who",
+      "cross"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "Could insects exploit plant ultrasound?",
+      "Can sound help identify crop water stress?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "A tomato plant with a stylised ultrasonic waveform.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0092867423002623",
+      "https://doi.org/10.1016/j.cell.2023.03.009"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P014",
+    "headline": "Do different languages share a common representation of meaning?",
+    "hook": "Brain-response models trained on some languages predicted responses to others.",
+    "short_summary": "A 2026 study combined brain imaging from speakers of twenty-one languages with multilingual language models. Models fitted to neural responses in some languages could predict responses in previously unseen languages. The findings point toward a shared component of meaning representation across languages, despite substantial differences in their sound and grammar.",
+    "deeper_explanation": "Languages can express similar ideas using very different sounds, words and grammatical structures. Researchers investigated whether those similarities extend to patterns of activity in the brain. They used multilingual computational models to represent language content and fitted statistical models linking those representations to brain-imaging measurements. Crucially, they then tested predictions on languages not used to fit the relevant model. Successful transfer across languages suggests that at least part of the measured neural response reflects common aspects of linguistic content. The results do not imply that every language shapes thought identically or that a computer model works exactly like the brain. Instead, they show how computational representations can help test questions about what is shared across diverse linguistic systems.",
+    "key_findings": [
+      "Data covered 21 languages",
+      "Cross-language models predicted responses to unseen languages"
+    ],
+    "why_it_matters": "Connects linguistic diversity, meaning and computational neuroscience.",
+    "research_methodology": "Functional MRI datasets and multilingual model representations; within-language and cross-language encoding tests.",
+    "evidence": {
+      "design": "lab_and_modelling",
+      "subjects": "humans",
+      "sample": "21 languages",
+      "sample_status": "from_entry"
+    },
+    "limitations": [
+      "Model predictions are not proof of identical neural mechanisms",
+      "The sampled languages do not represent all linguistic diversity",
+      "Imaging associations do not establish causality"
+    ],
+    "original_paper_title": "A shared meaning component across languages in the human brain",
+    "authors": [
+      "Andrea Gregor de Varda",
+      "Saima Malik-Moraleda",
+      "Greta Tuckute",
+      "Evelina Fedorenko"
+    ],
+    "publication_year": 2026,
+    "publication_venue": "Nature Neuroscience",
+    "doi": "10.1038/s41593-026-02523-6",
+    "original_paper_url": "https://doi.org/10.1038/s41593-026-02523-6",
+    "open_access_full_text_url": null,
+    "topic_tags": [
+      "Language neuroscience"
+    ],
+    "subtopic_tags": [
+      "Multilingualism",
+      "AI models"
+    ],
+    "family": "mind_brain",
+    "discovery_modes": [
+      "What's New",
+      "Surprise Me"
+    ],
+    "modes": [
+      "cross"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "Which features of meaning are language-specific?",
+      "How do bilingual brains represent the same story?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "abstract",
+    "suggested_visual_concept": "Different scripts converging into a shared abstract brain pattern.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://www.nature.com/articles/s41593-026-02523-6",
+      "https://doi.org/10.1038/s41593-026-02523-6"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  },
+  {
+    "id": "P015",
+    "headline": "Why do some bubbles bounce instead of sticking?",
+    "hook": "A rising bubble can rebound, settle or even break apart.",
+    "short_summary": "Researchers combined experiments and simulations to investigate what happens when a rising bubble collides with a solid surface. They identified four patterns of behaviour and developed a model connecting them to fluid properties and bubble dynamics. The work offers a framework for predicting when bubbles bounce, adhere or break.",
+    "deeper_explanation": "A bubble looks delicate, but a collision involves a complicated exchange of energy. Its surface deforms as it approaches a wall, while the surrounding liquid resists motion and dissipates energy. Depending on the balance between these effects, the bubble may rebound, settle with or without oscillation, or fragment. Researchers recorded collisions and simulated their dynamics to map the conditions associated with these outcomes. They also developed a simplified mechanical model that captured different collision behaviours. This is useful because bubble interactions matter in technologies ranging from gas processing to biomedical applications. The experiments deliberately isolate a single bubble encountering a horizontal rigid surface, so more complicated situations such as foams or moving boundaries remain separate problems.",
+    "key_findings": [
+      "Four collision regimes were identified",
+      "Fluid and bubble parameters govern bouncing",
+      "A mechanical model captured rebound and damped adhesion"
+    ],
+    "why_it_matters": "Turns a commonplace phenomenon into predictive fluid mechanics.",
+    "research_methodology": "High-speed imaging, numerical fluid simulations and a simplified mechanical model.",
+    "evidence": {
+      "design": "lab_and_modelling",
+      "subjects": "physical_system",
+      "sample": null,
+      "sample_status": "to_verify"
+    },
+    "limitations": [
+      "Focuses on single bubbles and rigid horizontal walls",
+      "Applications to complex interfaces need further validation"
+    ],
+    "original_paper_title": "When bubbles bounce or stick",
+    "authors": [
+      "Xiangyu Zhang",
+      "Zhenbo Xu",
+      "Steven Wang",
+      "Kim Meow Liew"
+    ],
+    "publication_year": 2026,
+    "publication_venue": "Nature Communications",
+    "doi": "10.1038/s41467-026-70921-2",
+    "original_paper_url": "https://doi.org/10.1038/s41467-026-70921-2",
+    "open_access_full_text_url": "https://www.nature.com/articles/s41467-026-70921-2",
+    "topic_tags": [
+      "Fluid mechanics"
+    ],
+    "subtopic_tags": [
+      "Bubbles",
+      "Interfaces"
+    ],
+    "family": "physical_world",
+    "discovery_modes": [
+      "What's New",
+      "Everyday Science"
+    ],
+    "modes": [
+      "why"
+    ],
+    "guess": null,
+    "related_research_questions": [
+      "Why do bubbles behave differently in viscous liquids?",
+      "What changes in microgravity?"
+    ],
+    "estimated_reading_time_minutes": 2,
+    "publication_type": "peer_reviewed_article",
+    "summary_source": "full_text",
+    "suggested_visual_concept": "Four-panel macro illustration of bounce, oscillation, adhesion and breakup.",
+    "competing_evidence": [],
+    "verification_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13168348/",
+      "https://doi.org/10.1038/s41467-026-70921-2",
+      "https://www.nature.com/articles/s41467-026-70921-2"
+    ],
+    "verification_date": "2026-12-15",
+    "reading_time_basis": "Curated card and deeper explanation, not the original paper.",
+    "integrity_status": "no_specific_issue_identified_in_reviewed_sources"
+  }
+]

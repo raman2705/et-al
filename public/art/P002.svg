@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Why do wombats poop cubes?">
+<ellipse cx="116" cy="176" rx="92" ry="6" fill="#000000" opacity="0.12"/>
+<rect x="72" y="146" width="16" height="26" rx="7" fill="#8C6342"/>
+<rect x="98" y="150" width="16" height="22" rx="7" fill="#8C6342"/>
+<rect x="134" y="150" width="16" height="22" rx="7" fill="#8C6342"/>
+<rect x="158" y="146" width="16" height="26" rx="7" fill="#8C6342"/>
+<ellipse cx="122" cy="130" rx="66" ry="38" fill="#A87B55"/>
+<ellipse cx="126" cy="148" rx="56" ry="16" fill="#95694A"/>
+<circle cx="170" cy="90" r="9" fill="#8C6342"/><circle cx="170" cy="90" r="4" fill="#C79A75"/>
+<circle cx="188" cy="88" r="9" fill="#8C6342"/><circle cx="188" cy="88" r="4" fill="#C79A75"/>
+<ellipse cx="182" cy="118" rx="32" ry="28" fill="#A87B55"/>
+<ellipse cx="188" cy="132" rx="24" ry="11" fill="#95694A"/>
+<rect x="202" y="110" width="18" height="16" rx="6" fill="#2B211B"/>
+<circle cx="188" cy="110" r="3.5" fill="#2B211B"/>
+<rect x="16" y="154" width="18" height="18" fill="#6F4A2F"/><polygon points="16,154 22,148 40,148 34,154" fill="#8A5E3D"/><polygon points="34,154 40,148 40,166 34,172" fill="#5A3B25"/><rect x="40" y="154" width="18" height="18" fill="#6F4A2F"/><polygon points="40,154 46,148 64,148 58,154" fill="#8A5E3D"/><polygon points="58,154 64,148 64,166 58,172" fill="#5A3B25"/><rect x="28" y="130" width="18" height="18" fill="#6F4A2F"/><polygon points="28,130 34,124 52,124 46,130" fill="#8A5E3D"/><polygon points="46,130 52,124 52,142 46,148" fill="#5A3B25"/></svg>

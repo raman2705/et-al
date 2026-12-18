@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Colours from CLAUDE.md. Use them as CSS variables (var(--ink))
+   or as Tailwind classes (bg-ink, text-muted, bg-mind-brain). */
+:root {
+  --ink: #121212;
+  --white: #ffffff;
+  --cream: #fff8ec;
+  --track: #f2f0ea;
+  --rule: #e4e1d8;
+  --muted: #555555;
+
+  --animals-nature: #7bd389;
+  --physical-world: #7cc6fe;
+  --mind-brain: #ff8a80;
+  --society-behaviour: #ffd23f;
+  --ai-tech: #c3b1ff;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-white: var(--white);
+  --color-cream: var(--cream);
+  --color-track: var(--track);
+  --color-rule: var(--rule);
+  --color-muted: var(--muted);
+
+  --color-animals-nature: var(--animals-nature);
+  --color-physical-world: var(--physical-world);
+  --color-mind-brain: var(--mind-brain);
+  --color-society-behaviour: var(--society-behaviour);
+  --color-ai-tech: var(--ai-tech);
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, serif;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

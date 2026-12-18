@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="The mysterious objects that look like asteroids but move like comets">
+<ellipse cx="120" cy="108" rx="104" ry="44" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="5 8" opacity="0.7"/>
+<g fill="#FFFFFF"><circle cx="34" cy="34" r="2"/><circle cx="210" cy="28" r="2.5"/><circle cx="196" cy="170" r="1.8"/><circle cx="40" cy="168" r="1.8"/><circle cx="160" cy="40" r="1.5"/></g>
+<g fill="#FFFFFF" opacity="0.55"><circle cx="70" cy="96" r="7"/><circle cx="54" cy="92" r="5"/><circle cx="42" cy="88" r="3.5"/><circle cx="32" cy="85" r="2.5"/></g>
+<path d="M114 70 C142 62 170 74 172 100 C174 126 152 142 126 140 C100 138 82 124 84 102 C86 84 96 74 114 70 Z" fill="#4A4F5C"/>
+<path d="M152 74 C166 84 174 96 172 110 C170 130 152 142 126 140 C146 132 158 118 158 100 C158 90 156 82 152 74 Z" fill="#363A45"/>
+<ellipse cx="112" cy="94" rx="10" ry="7" fill="#5E6474"/>
+<ellipse cx="134" cy="118" rx="7" ry="5" fill="#5E6474"/>
+<ellipse cx="104" cy="120" rx="5" ry="3.5" fill="#5E6474"/>
+<ellipse cx="106" cy="84" rx="8" ry="3" fill="#6D7486"/>
+</svg>

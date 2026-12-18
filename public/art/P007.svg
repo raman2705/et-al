@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="The marshmallow test was never the whole story">
+<ellipse cx="110" cy="164" rx="82" ry="18" fill="#FFFFFF"/>
+<ellipse cx="110" cy="168" rx="64" ry="10" fill="#EDE6DA"/>
+<ellipse cx="110" cy="158" rx="28" ry="8" fill="#F1E2D4"/>
+<rect x="82" y="112" width="56" height="46" fill="#FFF8F1"/>
+<rect x="118" y="112" width="20" height="46" fill="#F1E2D4"/>
+<ellipse cx="110" cy="112" rx="28" ry="8" fill="#FFFFFF"/>
+<rect x="174" y="66" width="40" height="7" rx="3" fill="#A8744F"/>
+<rect x="174" y="132" width="40" height="7" rx="3" fill="#A8744F"/>
+<rect x="177" y="72" width="4" height="62" fill="#A8744F"/><rect x="207" y="72" width="4" height="62" fill="#A8744F"/>
+<polygon points="182,73 206,73 194,102" fill="#E9F6FF"/>
+<polygon points="194,103 182,132 206,132" fill="#E9F6FF"/>
+<polygon points="187,80 201,80 194,96" fill="#F2C25B"/>
+<polygon points="185,132 203,132 194,120" fill="#F2C25B"/>
+</svg>

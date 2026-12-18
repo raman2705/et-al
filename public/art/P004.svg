@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 20 270 220" role="img" aria-label="What happens when rain hits dry earth?">
+<g fill="#FFFFFF" opacity="0.75">
+<rect x="88" y="34" width="5" height="24" rx="2.5" transform="rotate(12 90 46)"/>
+<rect x="300" y="30" width="5" height="22" rx="2.5" transform="rotate(12 302 41)"/>
+<rect x="290" y="82" width="4" height="18" rx="2" transform="rotate(12 292 91)"/>
+<rect x="98" y="92" width="4" height="16" rx="2" transform="rotate(12 100 100)"/>
+</g>
+<path d="M60 182 C110 172 140 186 180 178 C230 170 280 184 330 176 V240 H60 Z" fill="#B47C54"/>
+<path d="M60 206 C110 198 160 212 230 204 C280 198 310 208 330 202 V240 H60 Z" fill="#94603F"/>
+<g fill="#D7A57C"><ellipse cx="92" cy="198" rx="9" ry="5"/><ellipse cx="296" cy="196" rx="7" ry="4"/><ellipse cx="232" cy="222" rx="10" ry="5"/><ellipse cx="120" cy="226" rx="6" ry="3.5"/></g>
+<ellipse cx="195" cy="180" rx="46" ry="7" fill="#7E5236" opacity="0.45"/>
+<path d="M195 28 C195 28 158 82 158 112 C158 134 175 150 195 150 C215 150 232 134 232 112 C232 82 195 28 195 28 Z" fill="#E4F3FF"/>
+<path d="M195 28 C195 28 216 84 216 112 C216 132 207 146 195 150 C215 150 232 134 232 112 C232 82 195 28 195 28 Z" fill="#BFDDF6"/>
+<ellipse cx="178" cy="106" rx="7" ry="14" fill="#FFFFFF" transform="rotate(18 178 106)"/>
+<path d="M150 178 C160 162 172 168 176 176 Z" fill="#E4F3FF"/>
+<path d="M240 178 C230 162 218 168 214 176 Z" fill="#E4F3FF"/>
+<g fill="#FFFFFF"><circle cx="146" cy="156" r="5"/><circle cx="246" cy="154" r="5"/><circle cx="130" cy="136" r="3.5"/><circle cx="262" cy="132" r="3.5"/><circle cx="160" cy="132" r="2.5"/><circle cx="232" cy="128" r="2.5"/></g>
+<g fill="#FFFFFF" opacity="0.7"><circle cx="120" cy="112" r="2"/><circle cx="270" cy="104" r="2"/><circle cx="142" cy="96" r="1.6"/><circle cx="250" cy="88" r="1.6"/></g>
+</svg>

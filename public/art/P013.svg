@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Stressed plants make sounds we cannot hear">
+<ellipse cx="120" cy="188" rx="40" ry="5" fill="#000000" opacity="0.12"/>
+<rect x="117" y="60" width="6" height="76" rx="3" fill="#2E7D4F"/>
+<ellipse cx="98" cy="98" rx="22" ry="10" fill="#2E8B57" transform="rotate(-25 98 98)"/>
+<ellipse cx="144" cy="84" rx="22" ry="10" fill="#3FA66A" transform="rotate(25 144 84)"/>
+<ellipse cx="102" cy="68" rx="16" ry="8" fill="#3FA66A" transform="rotate(-40 102 68)"/>
+<ellipse cx="140" cy="114" rx="18" ry="8" fill="#2E8B57" transform="rotate(20 140 114)"/>
+<circle cx="154" cy="104" r="8" fill="#E5534B"/><circle cx="151" cy="101" r="2.5" fill="#F28B84"/>
+<polygon points="92,140 148,140 142,186 98,186" fill="#D9774A"/>
+<polygon points="120,140 148,140 142,186 120,186" fill="#BF6037"/>
+<rect x="84" y="130" width="72" height="14" rx="4" fill="#E58A5E"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round">
+<path d="M174 82 q12 14 0 28"/><path d="M190 72 q20 24 0 48"/><path d="M206 62 q28 34 0 68"/>
+</g>
+</svg>

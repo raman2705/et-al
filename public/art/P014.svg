@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Do different languages share a common representation of meaning?">
+<circle cx="120" cy="128" r="54" fill="#FFF1EC"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="4 6" stroke-linecap="round">
+<path d="M58 62 Q80 100 100 112"/><path d="M182 58 Q160 96 140 110"/><path d="M38 150 Q60 140 82 132"/>
+</g>
+<ellipse cx="106" cy="128" rx="28" ry="24" fill="#FFC9C2"/>
+<ellipse cx="134" cy="128" rx="28" ry="24" fill="#FFC9C2"/>
+<ellipse cx="120" cy="140" rx="40" ry="12" fill="#F7B3AA"/>
+<g fill="none" stroke="#F29B90" stroke-width="4" stroke-linecap="round">
+<path d="M100 118 q8 -6 14 2"/><path d="M128 114 q8 6 14 -2"/><path d="M106 134 q6 4 12 0"/><path d="M120 108 v40"/>
+</g>
+<rect x="20" y="24" width="74" height="44" rx="14" fill="#FFFFFF"/><polygon points="46,66 60,66 44,80" fill="#FFFFFF"/>
+<g fill="#FF8A80"><rect x="32" y="38" width="22" height="5" rx="2.5"/><rect x="58" y="38" width="22" height="5" rx="2.5"/><rect x="32" y="50" width="34" height="5" rx="2.5"/></g>
+<rect x="148" y="20" width="74" height="44" rx="14" fill="#FFD23F"/><polygon points="176,62 190,62 194,78" fill="#FFD23F"/>
+<g fill="#26335C"><circle cx="164" cy="36" r="4"/><rect x="174" y="33" width="16" height="5" rx="2.5"/><circle cx="200" cy="36" r="4"/><rect x="162" y="47" width="40" height="5" rx="2.5"/></g>
+<rect x="6" y="140" width="40" height="30" rx="10" fill="#7CC6FE"/>
+<g fill="#26335C"><rect x="14" y="150" width="10" height="4" rx="2"/><rect x="28" y="150" width="10" height="4" rx="2"/><rect x="14" y="158" width="18" height="4" rx="2"/></g>
+</svg>

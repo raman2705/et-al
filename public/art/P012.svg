@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="How to convince your brain that a rubber hand is yours">
+<circle cx="120" cy="100" r="80" fill="#FFF1EC"/>
+<rect x="92" y="152" width="50" height="30" rx="8" fill="#3D7DD8"/>
+<rect x="86" y="102" width="64" height="58" rx="16" fill="#F7C8B7"/>
+<rect x="118" y="104" width="32" height="56" rx="14" fill="#E9AE98"/>
+<rect x="88" y="56" width="12" height="54" rx="6" fill="#F7C8B7"/>
+<rect x="102" y="46" width="12" height="62" rx="6" fill="#F7C8B7"/>
+<rect x="116" y="50" width="12" height="58" rx="6" fill="#F7C8B7"/>
+<rect x="130" y="62" width="11" height="46" rx="5.5" fill="#E9AE98"/>
+<rect x="60" y="114" width="34" height="13" rx="6.5" fill="#F7C8B7" transform="rotate(-38 77 120)"/>
+<rect x="166" y="28" width="9" height="62" rx="4.5" fill="#E0922F" transform="rotate(38 170 59)"/>
+<rect x="148" y="78" width="12" height="12" rx="2" fill="#B8BEC8" transform="rotate(38 154 84)"/>
+<path d="M142 92 C136 102 128 104 124 102 C126 96 132 88 142 88 Z" fill="#2B2B2B"/>
+<g fill="#FF8A80"><rect x="108" y="128" width="10" height="3" rx="1.5" transform="rotate(-20 113 129)"/><rect x="110" y="138" width="8" height="3" rx="1.5" transform="rotate(10 114 139)"/></g>
+</svg>

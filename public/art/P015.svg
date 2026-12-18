@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="Why do some bubbles bounce instead of sticking?">
+<rect x="18" y="26" width="204" height="18" rx="6" fill="#9AA6B5"/>
+<rect x="18" y="38" width="204" height="6" rx="3" fill="#7E8A99"/>
+<ellipse cx="112" cy="62" rx="32" ry="17" fill="#EAF6FF" opacity="0.75"/>
+<ellipse cx="112" cy="63" rx="26" ry="12" fill="#7CC6FE" opacity="0.55"/>
+<ellipse cx="100" cy="58" rx="8" ry="3.5" fill="#FFFFFF"/>
+<g fill="#FFFFFF" opacity="0.8"><rect x="78" y="84" width="10" height="3" rx="1.5" transform="rotate(30 83 85)"/><rect x="138" y="84" width="10" height="3" rx="1.5" transform="rotate(-30 143 85)"/></g>
+<circle cx="156" cy="126" r="22" fill="#EAF6FF" opacity="0.75"/><circle cx="156" cy="127" r="17" fill="#7CC6FE" opacity="0.55"/><ellipse cx="148" cy="118" rx="6" ry="3.5" fill="#FFFFFF" transform="rotate(-30 148 118)"/>
+<circle cx="92" cy="150" r="13" fill="#EAF6FF" opacity="0.75"/><circle cx="92" cy="151" r="9.5" fill="#7CC6FE" opacity="0.55"/><ellipse cx="87" cy="145" rx="3.5" ry="2" fill="#FFFFFF" transform="rotate(-30 87 145)"/>
+<circle cx="178" cy="176" r="8" fill="#EAF6FF" opacity="0.75"/><circle cx="178" cy="176.5" r="5.5" fill="#7CC6FE" opacity="0.55"/>
+<circle cx="120" cy="182" r="5" fill="#EAF6FF" opacity="0.75"/>
+</svg>

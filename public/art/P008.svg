@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="How do people sleep without modern technology?">
+<circle cx="120" cy="92" r="72" fill="#26335C"/>
+<circle cx="140" cy="66" r="24" fill="#F6E39A"/>
+<circle cx="152" cy="58" r="22" fill="#26335C"/>
+<g fill="#FFFFFF"><circle cx="86" cy="52" r="2.5"/><circle cx="104" cy="34" r="1.8"/><circle cx="72" cy="86" r="1.8"/><circle cx="176" cy="100" r="2"/><circle cx="160" cy="124" r="1.5"/></g>
+<ellipse cx="120" cy="178" rx="76" ry="8" fill="#000000" opacity="0.12"/>
+<rect x="86" y="160" width="68" height="10" rx="5" fill="#8C5A36" transform="rotate(-12 120 165)"/>
+<rect x="86" y="160" width="68" height="10" rx="5" fill="#A06B44" transform="rotate(12 120 165)"/>
+<path d="M120 102 C134 122 142 134 140 148 C138 160 130 166 120 166 C110 166 102 160 100 148 C98 136 108 126 120 102 Z" fill="#F28C38"/>
+<path d="M120 126 C128 138 132 146 130 154 C128 160 124 164 120 164 C116 164 112 160 110 154 C108 146 114 138 120 126 Z" fill="#F7C948"/>
+</svg>
