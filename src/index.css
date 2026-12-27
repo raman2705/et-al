@@ -36,10 +36,35 @@
   --font-serif: "Newsreader", Georgia, serif;
 }
 
+html,
+body {
+  height: 100%;
+  overflow: hidden; /* the feed scrolls, not the page */
+}
+
 body {
   background: var(--cream);
   color: var(--ink);
   font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible focus for keyboard users. Ink on light surfaces, white on the ink nav. */
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.nav-item:focus-visible {
+  outline-color: var(--white);
+  outline-offset: -6px;
+}
+
+/* Small press feedback on buttons. */
+.press {
+  transition: transform 120ms ease;
+}
+.press:active {
+  transform: scale(0.96);
 }
 
 @media (prefers-reduced-motion: reduce) {
