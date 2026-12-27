@@ -3,7 +3,7 @@ import Card from './Card.jsx'
 
 // Vertical scroll-snap feed, one card per screen.
 // Tells the parent which paper is on screen, so the nav can match its colour.
-export default function Feed({ papers, onActiveChange }) {
+export default function Feed({ papers, onActiveChange, onOpen }) {
   const ref = useRef(null)
 
   useEffect(() => {
@@ -27,7 +27,7 @@ export default function Feed({ papers, onActiveChange }) {
       className="min-h-0 flex-1 snap-y snap-mandatory overflow-y-auto overscroll-contain"
     >
       {papers.map((paper) => (
-        <Card key={paper.id} paper={paper} />
+        <Card key={paper.id} paper={paper} onOpen={onOpen} />
       ))}
     </div>
   )

@@ -1,19 +1,13 @@
 import { useState } from 'react'
 import { FIELDS } from '../fields.js'
-import { DESIGN_LABELS, SUMMARY_LABELS, statusLabel, metaLine } from '../labels.js'
+import { evidenceRows, metaLine } from '../labels.js'
+import EvidenceTable from './EvidenceTable.jsx'
 
 // One full-screen paper card in the For You feed.
-export default function Card({ paper }) {
+export default function Card({ paper, onOpen }) {
   const field = FIELDS[paper.family]
   // T2: saving is visual only. T5 makes it persist.
   const [saved, setSaved] = useState(false)
-
-  const evidenceRows = [
-    ['Design', DESIGN_LABELS[paper.evidence?.design]],
-    ['Sample', paper.evidence?.sample],
-    ['Status', statusLabel(paper.publication_type)],
-    ['Summary', SUMMARY_LABELS[paper.summary_source]],
-  ].filter(([, value]) => value)
 
   const meta = metaLine(paper)
   const minutes = paper.estimated_reading_time_minutes
@@ -69,24 +63,17 @@ export default function Card({ paper }) {
           <p className="mt-2 font-serif text-[19px] leading-snug italic">{paper.hook}</p>
         )}
 
-        {evidenceRows.length > 0 && (
-          <dl className="mt-4 text-sm [@media(max-height:699.98px)]:mt-3">
-            {evidenceRows.map(([label, value]) => (
-              <div
-                key={label}
-                className="flex justify-between gap-4 border-b border-rule py-2 first:border-t [@media(max-height:699.98px)]:py-1.5"
-              >
-                <dt className="text-muted">{label}</dt>
-                <dd className="text-right font-medium">{value}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
+        <EvidenceTable
+          rows={evidenceRows(paper)}
+          tight
+          className="mt-4 [@media(max-height:699.98px)]:mt-3"
+        />
 
         <div className="mt-auto flex items-center gap-3 pt-5 [@media(max-height:699.98px)]:pt-4">
-          {/* T3 opens the full card from here. */}
           <button
             type="button"
+            aria-haspopup="dialog"
+            onClick={(e) => onOpen(paper.id, e.currentTarget)}
             className="press h-14 flex-1 rounded-full bg-ink font-display text-lg font-bold text-white"
           >
             Tell me more
