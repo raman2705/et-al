@@ -59,7 +59,9 @@ export default function Card({ paper }) {
           </div>
         )}
 
-        <h2 className="mt-2 font-display text-[30px] leading-[1.05] font-extrabold">
+        {/* Screens shorter than 700px get a 26px headline and slightly tighter
+            spacing below, so every card fits without scrolling. */}
+        <h2 className="mt-2 font-display text-[30px] leading-[1.05] font-extrabold [@media(max-height:699.98px)]:text-[26px]">
           {paper.headline}
         </h2>
 
@@ -68,11 +70,11 @@ export default function Card({ paper }) {
         )}
 
         {evidenceRows.length > 0 && (
-          <dl className="mt-4 text-sm">
+          <dl className="mt-4 text-sm [@media(max-height:699.98px)]:mt-3">
             {evidenceRows.map(([label, value]) => (
               <div
                 key={label}
-                className="flex justify-between gap-4 border-b border-rule py-2 first:border-t"
+                className="flex justify-between gap-4 border-b border-rule py-2 first:border-t [@media(max-height:699.98px)]:py-1.5"
               >
                 <dt className="text-muted">{label}</dt>
                 <dd className="text-right font-medium">{value}</dd>
@@ -81,7 +83,7 @@ export default function Card({ paper }) {
           </dl>
         )}
 
-        <div className="mt-auto flex items-center gap-3 pt-5">
+        <div className="mt-auto flex items-center gap-3 pt-5 [@media(max-height:699.98px)]:pt-4">
           {/* T3 opens the full card from here. */}
           <button
             type="button"
