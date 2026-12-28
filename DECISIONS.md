@@ -33,7 +33,6 @@ Decisions and design in a Claude chat, building in Claude Code, papers researche
 
 ## Open
 
-- Guess questions for P003, P006, P008 and P011 need a final check.
 - P006's headline says "report"; the study measured emailing the owner. Consider "return".
 - P014 and P015 (2026 papers): confirm DOIs by hand.
 - Sample sizes marked `to_verify` in 9 papers: add only from the paper itself.

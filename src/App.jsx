@@ -3,6 +3,7 @@ import papers from './data/papers.json'
 import { FIELDS } from './fields.js'
 import { loadPicks, savePicks, forYouOrder, shuffle } from './picks.js'
 import { loadSaved, writeSaved } from './saved.js'
+import { loadGuesses, writeGuesses } from './guesses.js'
 import { parseHash, viewHash } from './route.js'
 import Onboarding from './components/Onboarding.jsx'
 import Feed from './components/Feed.jsx'
@@ -31,6 +32,7 @@ export default function App() {
   const [activeId, setActiveId] = useState(() => order[0]?.id)
   const [saved, setSaved] = useState(() => loadSaved(PAPER_IDS))
   const [route, setRoute] = useState(() => readRoute())
+  const [guesses, setGuesses] = useState(loadGuesses)
 
   const openerRef = useRef(null)
   const pushedPaperRef = useRef(false)
@@ -59,6 +61,15 @@ export default function App() {
     setSaved((list) => {
       const next = list.includes(id) ? list.filter((x) => x !== id) : [id, ...list]
       writeSaved(next)
+      return next
+    })
+  }, [])
+
+  // Remember each guess (or skip), so a card isn't asked twice.
+  const recordGuess = useCallback((id, option) => {
+    setGuesses((all) => {
+      const next = { ...all, [id]: option }
+      writeGuesses(next)
       return next
     })
   }, [])
@@ -140,6 +151,8 @@ export default function App() {
               onOpen={open}
               savedIds={savedIds}
               onToggleSave={toggleSave}
+              guesses={guesses}
+              onGuess={recordGuess}
             />
           </>
         )}

@@ -2,7 +2,13 @@ import { FIELDS } from './fields.js'
 
 // Browse modes, in the order from CLAUDE.md.
 export const MODES = [
-  { id: 'surprise', name: 'Surprise me', description: "Fields you didn't pick." },
+  {
+    id: 'surprise',
+    name: 'Surprise me',
+    description: "Fields you didn't pick.",
+    // Used instead when every field (or none) is picked, and Surprise me shows a random five.
+    allFieldsDescription: 'A random handful from every field.',
+  },
   { id: 'who', name: 'Who studied this?', description: 'Real research that sounds made up.' },
   { id: 'contested', name: 'Contested', description: 'Findings with evidence on both sides.' },
   { id: 'rabbit', name: 'Rabbit hole', description: 'Start somewhere and keep going deeper.' },

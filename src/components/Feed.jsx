@@ -3,7 +3,7 @@ import Card from './Card.jsx'
 
 // Vertical scroll-snap feed, one card per screen.
 // Tells the parent which paper is on screen, so the nav can match its colour.
-export default function Feed({ papers, startId, onActiveChange, onOpen, savedIds, onToggleSave }) {
+export default function Feed({ papers, startId, onActiveChange, onOpen, savedIds, onToggleSave, guesses, onGuess }) {
   const ref = useRef(null)
 
   // Coming back from Browse or Saved: start at the card you were last on.
@@ -41,6 +41,9 @@ export default function Feed({ papers, startId, onActiveChange, onOpen, savedIds
           onOpen={onOpen}
           saved={savedIds.has(paper.id)}
           onToggleSave={onToggleSave}
+          answered={paper.id in guesses}
+          picked={guesses[paper.id] ?? null}
+          onGuess={onGuess}
         />
       ))}
     </div>

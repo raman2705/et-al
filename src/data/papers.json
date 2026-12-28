@@ -207,7 +207,7 @@
         "No"
       ],
       "answer": "Yes",
-      "status": "draft_needs_review"
+      "status": "reviewed"
     },
     "related_research_questions": [
       "How does information spread through insect colonies?",
@@ -417,7 +417,7 @@
         "Fewer"
       ],
       "answer": "More",
-      "status": "draft_needs_review"
+      "status": "reviewed"
     },
     "related_research_questions": [
       "How does anonymity affect honesty?",
@@ -575,7 +575,7 @@
         "No"
       ],
       "answer": "No",
-      "status": "draft_needs_review"
+      "status": "reviewed"
     },
     "related_research_questions": [
       "How does ambient temperature affect sleep?",
@@ -798,7 +798,7 @@
         "Slower"
       ],
       "answer": "Slower",
-      "status": "draft_needs_review"
+      "status": "reviewed"
     },
     "related_research_questions": [
       "When does AI reduce total task time?",

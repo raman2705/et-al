@@ -16,6 +16,7 @@ export default function Browse({ papers, picks, randomFive, mode, onModeChange, 
   }, [current.id])
 
   const allFields = !picks?.length || picks.length === Object.keys(FIELDS).length
+  const description = (allFields && current.allFieldsDescription) || current.description
   const fieldNames = allFields ? 'all of them' : picks.map((f) => FIELDS[f].label).join(', ')
 
   return (
@@ -60,7 +61,7 @@ export default function Browse({ papers, picks, randomFive, mode, onModeChange, 
         </div>
 
         <p className="mt-4 text-[15px]" aria-live="polite">
-          {current.description}{' '}
+          {description}{' '}
           <span className="text-muted">
             {list.length} {list.length === 1 ? 'paper' : 'papers'}
           </span>
