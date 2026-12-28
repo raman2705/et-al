@@ -16,6 +16,15 @@ export default function Saved({ papers, onOpen }) {
             Nothing saved yet. Tap the bookmark on any card to keep it here.
           </p>
         )}
+
+        <div>
+        <a
+          href="#/about"
+          className="mt-8 inline-flex min-h-11 items-center text-[15px] font-semibold underline underline-offset-4"
+        >
+          About et al.
+        </a>
+        </div>
       </div>
     </main>
   )

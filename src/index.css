@@ -63,6 +63,11 @@ body {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
+/* Headings and lines the app moves focus to (so screen readers start there) are not
+   controls, so they get no ring. Every button and link keeps one. */
+[tabindex="-1"]:focus-visible {
+  outline: none;
+}
 .nav-item:focus-visible {
   outline-color: var(--white);
   outline-offset: -6px;

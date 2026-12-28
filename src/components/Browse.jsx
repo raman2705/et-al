@@ -72,6 +72,15 @@ export default function Browse({ papers, picks, randomFive, mode, onModeChange, 
         </div>
 
         {list.length < 3 && <p className="mt-2 text-sm text-muted">More papers coming soon.</p>}
+
+        <div>
+        <a
+          href="#/about"
+          className="mt-8 inline-flex min-h-11 items-center text-[15px] font-semibold underline underline-offset-4"
+        >
+          About et al.
+        </a>
+        </div>
       </div>
     </main>
   )

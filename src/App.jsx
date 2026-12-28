@@ -9,6 +9,7 @@ import Onboarding from './components/Onboarding.jsx'
 import Feed from './components/Feed.jsx'
 import Browse from './components/Browse.jsx'
 import Saved from './components/Saved.jsx'
+import About from './components/About.jsx'
 import BottomNav from './components/BottomNav.jsx'
 import OpenedCard from './components/OpenedCard.jsx'
 
@@ -116,6 +117,14 @@ export default function App() {
     if (route.base.view === 'browse') lastModeRef.current = route.base.mode
   }, [route.base])
 
+  // The browser tab title follows what's on screen.
+  useEffect(() => {
+    const titles = { browse: 'Browse', saved: 'Saved', about: 'About' }
+    const paper = byId[route.paper]
+    const page = paper ? paper.headline : titles[route.base.view]
+    document.title = page ? `${page} · et al.` : 'et al. · Real research, one card at a time'
+  }, [route])
+
   // When the paper closes (by any route), put focus back on what opened it.
   useEffect(() => {
     if (route.paper) return
@@ -174,6 +183,7 @@ export default function App() {
         {view === 'saved' && (
           <Saved papers={saved.map((id) => byId[id]).filter(Boolean)} onOpen={open} />
         )}
+        {view === 'about' && <About />}
         <BottomNav active={view} accent={accent} onNavigate={navigate} />
       </div>
 
