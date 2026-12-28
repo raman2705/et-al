@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react'
 import { FIELDS } from '../fields.js'
 import { evidenceRows, metaLine, INTEGRITY_NOTES } from '../labels.js'
 import EvidenceTable from './EvidenceTable.jsx'
+import { BookmarkIcon } from './Card.jsx'
 
 const TABS = [
   { id: 'understand', label: 'Understand' },
@@ -17,7 +18,7 @@ function prefersReducedMotion() {
 
 // The opened card: slides up over the feed with three tabs.
 // Opens from "Tell me more". Closes with the X button or the Escape key.
-export default function OpenedCard({ paper, onClose }) {
+export default function OpenedCard({ paper, onClose, saved, onToggleSave }) {
   const field = FIELDS[paper.family]
   const [tab, setTab] = useState('understand')
   const [closing, setClosing] = useState(false)
@@ -89,15 +90,26 @@ export default function OpenedCard({ paper, onClose }) {
           height="80"
           className="h-20 w-auto"
         />
-        <button
-          ref={closeButtonRef}
-          type="button"
-          onClick={requestClose}
-          aria-label="Close"
-          className="press grid size-12 place-items-center rounded-full bg-ink text-white"
-        >
-          <CloseIcon />
-        </button>
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            aria-pressed={saved}
+            aria-label={saved ? 'Saved' : 'Save this paper'}
+            onClick={() => onToggleSave(paper.id)}
+            className="press grid size-12 place-items-center rounded-full border-2 border-ink"
+          >
+            <BookmarkIcon filled={saved} />
+          </button>
+          <button
+            ref={closeButtonRef}
+            type="button"
+            onClick={requestClose}
+            aria-label="Close"
+            className="press grid size-12 place-items-center rounded-full bg-ink text-white"
+          >
+            <CloseIcon />
+          </button>
+        </div>
       </div>
 
       {/* White sheet. This part scrolls. */}

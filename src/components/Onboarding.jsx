@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { FIELDS } from '../fields.js'
 
 // The four drawings in the row at the top, each slightly tilted.
@@ -14,6 +14,19 @@ const HERO = [
 // current picks and has a Cancel button.
 export default function Onboarding({ papers, onDone, initialPicks = [], onCancel }) {
   const [picked, setPicked] = useState(initialPicks)
+  const headingRef = useRef(null)
+
+  // When opened from Browse: move focus here once, and let Escape cancel.
+  const editing = Boolean(onCancel)
+  useEffect(() => {
+    if (editing) headingRef.current?.focus()
+  }, [editing])
+  useEffect(() => {
+    if (!onCancel) return
+    const onKey = (e) => e.key === 'Escape' && onCancel()
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  })
   const byId = Object.fromEntries(papers.map((p) => [p.id, p]))
 
   function toggle(family) {
@@ -42,7 +55,11 @@ export default function Onboarding({ papers, onDone, initialPicks = [], onCancel
           })}
         </div>
 
-        <h1 className="mt-8 font-display text-[68px] leading-none font-extrabold tracking-tight">
+        <h1
+          ref={headingRef}
+          tabIndex={onCancel ? -1 : undefined}
+          className="mt-8 font-display text-[68px] leading-none font-extrabold tracking-tight"
+        >
           et al.
         </h1>
         <p className="mt-4 font-display text-[22px] leading-tight font-bold">

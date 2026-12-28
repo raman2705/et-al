@@ -1,0 +1,13 @@
+// Heading row for Browse and Saved: the page name, with the wordmark small on the right.
+export default function PageHeader({ title }) {
+  return (
+    <header className="flex items-baseline justify-between gap-4">
+      <h1 className="font-display text-[36px] leading-none font-extrabold tracking-tight">
+        {title}
+      </h1>
+      <p className="font-display text-lg font-extrabold tracking-tight" aria-hidden="true">
+        et al.
+      </p>
+    </header>
+  )
+}

@@ -1,13 +1,10 @@
-import { useState } from 'react'
 import { FIELDS } from '../fields.js'
 import { evidenceRows, metaLine } from '../labels.js'
 import EvidenceTable from './EvidenceTable.jsx'
 
 // One full-screen paper card in the For You feed.
-export default function Card({ paper, onOpen }) {
+export default function Card({ paper, onOpen, saved, onToggleSave }) {
   const field = FIELDS[paper.family]
-  // T2: saving is visual only. T5 makes it persist.
-  const [saved, setSaved] = useState(false)
 
   const meta = metaLine(paper)
   const minutes = paper.estimated_reading_time_minutes
@@ -82,7 +79,7 @@ export default function Card({ paper, onOpen }) {
             type="button"
             aria-pressed={saved}
             aria-label={saved ? 'Saved' : 'Save this paper'}
-            onClick={() => setSaved((s) => !s)}
+            onClick={() => onToggleSave(paper.id)}
             className="press grid size-14 shrink-0 place-items-center rounded-full border-2 border-ink"
           >
             <BookmarkIcon filled={saved} />
@@ -93,7 +90,7 @@ export default function Card({ paper, onOpen }) {
   )
 }
 
-function BookmarkIcon({ filled }) {
+export function BookmarkIcon({ filled }) {
   return (
     <svg
       viewBox="0 0 24 24"

@@ -5,8 +5,7 @@ const ITEMS = [
 ]
 
 // Bottom nav. The active item takes the current card's field colour.
-// T2: only For you exists. Browse and Saved arrive in T5.
-export default function BottomNav({ active = 'foryou', accent }) {
+export default function BottomNav({ active = 'foryou', accent, onNavigate }) {
   return (
     <nav aria-label="Main" className="h-[60px] shrink-0 bg-ink">
       <ul className="mx-auto grid h-full max-w-md grid-cols-3">
@@ -17,6 +16,7 @@ export default function BottomNav({ active = 'foryou', accent }) {
               <button
                 type="button"
                 aria-current={isActive ? 'page' : undefined}
+                onClick={() => onNavigate(item.id)}
                 className="nav-item h-full w-full text-[15px] font-semibold"
                 style={{ color: isActive ? accent : 'var(--white)' }}
               >
