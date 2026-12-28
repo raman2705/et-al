@@ -1,7 +1,9 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import Card from './Card.jsx'
 
-const STEPS = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }
+// Up and down move between cards; left and right switch sides on contested cards.
+const STEPS = { ArrowDown: 1, ArrowUp: -1 }
+const SIDE_STEPS = { ArrowRight: 1, ArrowLeft: -1 }
 
 // Vertical scroll-snap feed, one card per screen.
 // Tells the parent which paper is on screen, so the nav can match its colour.
@@ -25,12 +27,13 @@ export default function Feed({
   // The card the last arrow press is heading to, so quick presses don't skip or stall.
   const pending = useRef({ index: null, at: 0 })
 
-  // Arrow keys move to the next or previous card.
+  // Arrow keys: up and down move to the next or previous card.
   useEffect(() => {
     if (!keysEnabled) return
     const onKey = (e) => {
       const step = STEPS[e.key]
-      if (!step || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+      const sideStep = SIDE_STEPS[e.key]
+      if ((!step && !sideStep) || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
       if (e.target.closest?.('input, textarea, select, [contenteditable="true"], [role="tablist"]'))
         return
       const root = ref.current
@@ -40,8 +43,12 @@ export default function Feed({
       const current = recent
         ? pending.current.index
         : cards.findLastIndex((card) => card.offsetTop <= root.scrollTop + 2)
-      const next = Math.min(cards.length - 1, Math.max(0, current + step))
       e.preventDefault()
+      if (sideStep) {
+        cards[current]?.dispatchEvent(new CustomEvent('etal:side', { detail: sideStep }))
+        return
+      }
+      const next = Math.min(cards.length - 1, Math.max(0, current + step))
       if (next === current) return
       pending.current = { index: next, at: performance.now() }
       const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches

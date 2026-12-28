@@ -1,8 +1,11 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { FIELDS } from '../fields.js'
 import { guessFor } from '../guesses.js'
 import { evidenceRows, metaLine } from '../labels.js'
+import { competingFor, whyTheyDiffer } from '../contested.js'
 import EvidenceTable from './EvidenceTable.jsx'
+import OtherSide from './OtherSide.jsx'
+import SideDots from './SideDots.jsx'
 
 // One full-screen paper card in the For You feed.
 // Guess cards first ask their question; `answered` and `picked` say what the
@@ -29,17 +32,65 @@ export default function Card({ paper, onOpen, saved, onToggleSave, answered, pic
     onGuess(paper.id, option)
   }
 
+  // Contested cards have two sides, side by side in a row you can swipe.
+  // (A guess card asks its question first; the sides appear after.)
+  const competing = asking ? [] : competingFor(paper)
+  const contested = competing.length > 0
+  const [side, setSide] = useState(0)
+  const articleRef = useRef(null)
+  const sidesRef = useRef(null)
+  const sidesButtonRef = useRef(null)
+  const otherHeadingRef = useRef(null)
+  const switching = useRef({ to: null, timer: 0 })
+  const focusAfterSwitch = useRef(null)
+
+  function showSide(next, { moveFocus = true } = {}) {
+    const row = sidesRef.current
+    if (!row || next === side) return
+    // While the row glides over, ignore its scroll events so the side doesn't flicker.
+    clearTimeout(switching.current.timer)
+    switching.current = { to: next, timer: setTimeout(() => (switching.current.to = null), 900) }
+    focusAfterSwitch.current = moveFocus ? next : null
+    setSide(next)
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+    row.scrollTo({ left: next * row.clientWidth, behavior: reduce ? 'auto' : 'smooth' })
+  }
+
+  // A swipe: work out which side is now showing.
+  function onSidesScroll(e) {
+    const row = e.currentTarget
+    const { to } = switching.current
+    if (to !== null) {
+      if (Math.abs(row.scrollLeft - to * row.clientWidth) < 2) switching.current.to = null
+      return
+    }
+    setSide(Math.round(row.scrollLeft / row.clientWidth))
+  }
+
+  // After a button switch, focus the start of the side you moved to.
+  useEffect(() => {
+    const target = focusAfterSwitch.current
+    if (target === null) return
+    focusAfterSwitch.current = null
+    const el = target === 1 ? otherHeadingRef.current : sidesButtonRef.current
+    el?.focus({ preventScroll: true })
+  }, [side])
+
+  // Left and right arrow keys (sent by the feed) switch sides.
+  useEffect(() => {
+    const el = articleRef.current
+    if (!el || !contested) return
+    const onSideKey = (e) => showSide(Math.min(1, Math.max(0, side + e.detail)))
+    el.addEventListener('etal:side', onSideKey)
+    return () => el.removeEventListener('etal:side', onSideKey)
+  })
+
   const meta = metaLine(paper)
   const minutes = paper.estimated_reading_time_minutes
 
-  return (
-    <article
-      aria-label={asking ? 'Guess before you see' : paper.headline}
-      data-paper-id={paper.id}
-      tabIndex={-1}
-      className="flex min-h-full snap-start snap-always flex-col outline-none transition-transform duration-300 desk:mx-auto desk:w-[420px]"
-      style={{ background: field?.color }}
-    >
+  // The card's normal side: top bar, picture and white sheet.
+  const findingSide = (
+    <>
       {/* Top bar */}
       <div className="flex h-[60px] shrink-0 items-center justify-between px-5">
         {/* On desktop the wordmark is in the top bar instead. */}
@@ -79,6 +130,23 @@ export default function Card({ paper, onOpen, saved, onToggleSave, answered, pic
           height="220"
           className="max-h-[220px] min-h-0 w-auto max-w-[260px] flex-1 object-contain"
         />
+        {contested && (
+          <div className="flex shrink-0 items-center gap-3">
+            <SideDots active={0} />
+            {/* The pill is also a button, for anyone who can't swipe. */}
+            <button
+              ref={sidesButtonRef}
+              type="button"
+              onClick={() => showSide(1)}
+              aria-label="2 sides: show the other side"
+              className="press -my-2 flex h-11 items-center"
+            >
+              <span className="rounded-full bg-ink px-3 py-1 text-xs font-semibold text-white">
+                2 sides · swipe →
+              </span>
+            </button>
+          </div>
+        )}
       </div>
 
       {/* White sheet */}
@@ -108,11 +176,7 @@ export default function Card({ paper, onOpen, saved, onToggleSave, answered, pic
               <p className="mt-2 font-serif text-[19px] leading-snug italic">{paper.hook}</p>
             )}
 
-            <EvidenceTable
-              rows={evidenceRows(paper)}
-              tight
-              className="mt-4 short:mt-3"
-            />
+            <EvidenceTable rows={evidenceRows(paper)} tight className="mt-4 short:mt-3" />
 
             <div className="mt-auto flex items-center gap-3 pt-5 short:pt-4">
               <button
@@ -136,6 +200,61 @@ export default function Card({ paper, onOpen, saved, onToggleSave, answered, pic
           </>
         )}
       </div>
+    </>
+  )
+
+  return (
+    <article
+      aria-label={asking ? 'Guess before you see' : paper.headline}
+      ref={articleRef}
+      data-paper-id={paper.id}
+      tabIndex={-1}
+      className="relative flex min-h-full snap-start snap-always flex-col outline-none transition-transform duration-300 desk:mx-auto desk:w-[420px]"
+      style={{ background: field?.color }}
+    >
+      {contested ? (
+        <div
+          ref={sidesRef}
+          onScroll={onSidesScroll}
+          className="grid flex-1 auto-cols-[100%] grid-flow-col snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none]"
+        >
+          <div
+            className="flex snap-start snap-always flex-col"
+            inert={side !== 0 ? true : undefined}
+          >
+            {findingSide}
+          </div>
+          {/* The other side scrolls on its own if it is taller than the card. */}
+          <div className="relative snap-start snap-always" inert={side !== 1 ? true : undefined}>
+            <div className="absolute inset-0 overflow-y-auto">
+              <OtherSide
+                paper={paper}
+                field={field}
+                items={competing}
+                why={whyTheyDiffer(paper)}
+                headingRef={otherHeadingRef}
+                onBack={() => showSide(0)}
+              />
+            </div>
+          </div>
+        </div>
+      ) : (
+        findingSide
+      )}
+
+      {/* Desktop: a round arrow beside the card switches sides. */}
+      {contested && (
+        <button
+          type="button"
+          onClick={() => showSide(side === 0 ? 1 : 0, { moveFocus: false })}
+          aria-label={side === 0 ? 'Show the other side' : 'Back to the finding'}
+          className={`press absolute top-1/2 hidden size-12 -translate-y-1/2 place-items-center rounded-full bg-ink text-white desk:grid ${
+            side === 0 ? '-right-16' : '-left-16'
+          }`}
+        >
+          <ArrowIcon back={side === 1} />
+        </button>
+      )}
     </article>
   )
 }
@@ -172,6 +291,25 @@ function GuessPrompt({ guess, onAnswer }) {
         </button>
       </div>
     </div>
+  )
+}
+
+function ArrowIcon({ back }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width="22"
+      height="22"
+      aria-hidden="true"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      style={back ? { transform: 'scaleX(-1)' } : undefined}
+    >
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
   )
 }
 
