@@ -36,12 +36,17 @@ export default function Card({ paper, onOpen, saved, onToggleSave, answered, pic
     <article
       aria-label={asking ? 'Guess before you see' : paper.headline}
       data-paper-id={paper.id}
-      className="flex min-h-full snap-start snap-always flex-col"
+      tabIndex={-1}
+      className="flex min-h-full snap-start snap-always flex-col outline-none transition-transform duration-300 desk:mx-auto desk:w-[420px]"
       style={{ background: field?.color }}
     >
       {/* Top bar */}
       <div className="flex h-[60px] shrink-0 items-center justify-between px-5">
-        <p className="font-display text-[22px] font-extrabold tracking-tight" aria-hidden="true">
+        {/* On desktop the wordmark is in the top bar instead. */}
+        <p
+          className="font-display text-[22px] font-extrabold tracking-tight desk:invisible"
+          aria-hidden="true"
+        >
           et al.
         </p>
         {field && (
@@ -89,12 +94,12 @@ export default function Card({ paper, onOpen, saved, onToggleSave, answered, pic
               </div>
             )}
 
-            {/* Screens shorter than 700px get a 26px headline and slightly tighter
+            {/* Screens shorter than 740px get a 26px headline and slightly tighter
                 spacing below, so every card fits without scrolling. */}
             <h2
               ref={headlineRef}
               tabIndex={-1}
-              className="mt-2 font-display text-[30px] leading-[1.05] font-extrabold [@media(max-height:699.98px)]:text-[26px]"
+              className="mt-2 font-display text-[30px] leading-[1.05] font-extrabold short:text-[26px]"
             >
               {paper.headline}
             </h2>
@@ -106,10 +111,10 @@ export default function Card({ paper, onOpen, saved, onToggleSave, answered, pic
             <EvidenceTable
               rows={evidenceRows(paper)}
               tight
-              className="mt-4 [@media(max-height:699.98px)]:mt-3"
+              className="mt-4 short:mt-3"
             />
 
-            <div className="mt-auto flex items-center gap-3 pt-5 [@media(max-height:699.98px)]:pt-4">
+            <div className="mt-auto flex items-center gap-3 pt-5 short:pt-4">
               <button
                 type="button"
                 aria-haspopup="dialog"

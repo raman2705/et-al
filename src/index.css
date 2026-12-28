@@ -36,6 +36,15 @@
   --font-serif: "Newsreader", Georgia, serif;
 }
 
+/* Desktop layout starts at 900px: use the `desk:` prefix, e.g. desk:w-[420px]. */
+@theme {
+  --breakpoint-desk: 900px;
+}
+
+/* Short screens (under 740px tall) get a smaller headline and tighter spacing on
+   cards, so every card fits without scrolling. Use the `short:` prefix. */
+@custom-variant short (@media (max-height: 739.98px));
+
 html,
 body {
   height: 100%;
@@ -91,6 +100,23 @@ body {
 }
 .sheet-out {
   animation: sheet-down 280ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+/* On desktop the opened card is a side panel, so it eases in from the right instead. */
+@keyframes panel-in {
+  from { transform: translateX(24px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes panel-out {
+  from { transform: translateX(0); opacity: 1; }
+  to { transform: translateX(24px); opacity: 0; }
+}
+@media (min-width: 900px) {
+  .sheet-in {
+    animation: panel-in 220ms ease-out;
+  }
+  .sheet-out {
+    animation: panel-out 200ms ease-in forwards;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .sheet-in,

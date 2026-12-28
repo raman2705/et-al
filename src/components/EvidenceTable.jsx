@@ -2,7 +2,7 @@
 // `tight` squeezes the rows a little on short screens (used by the card).
 export default function EvidenceTable({ rows, tight = false, className = '' }) {
   if (rows.length === 0) return null
-  const rowPad = tight ? 'py-2 [@media(max-height:699.98px)]:py-1.5' : 'py-2.5'
+  const rowPad = tight ? 'py-2 short:py-1.5' : 'py-2.5'
   return (
     <dl className={`text-sm ${className}`}>
       {rows.map(([label, value]) => (

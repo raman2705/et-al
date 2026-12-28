@@ -5,7 +5,11 @@ export default function PageHeader({ title }) {
       <h1 className="font-display text-[36px] leading-none font-extrabold tracking-tight">
         {title}
       </h1>
-      <p className="font-display text-lg font-extrabold tracking-tight" aria-hidden="true">
+      {/* On desktop the wordmark is in the top bar instead. */}
+      <p
+        className="font-display text-lg font-extrabold tracking-tight desk:hidden"
+        aria-hidden="true"
+      >
         et al.
       </p>
     </header>

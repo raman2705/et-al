@@ -1,10 +1,57 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import Card from './Card.jsx'
 
+const STEPS = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }
+
 // Vertical scroll-snap feed, one card per screen.
 // Tells the parent which paper is on screen, so the nav can match its colour.
-export default function Feed({ papers, startId, onActiveChange, onOpen, savedIds, onToggleSave, guesses, onGuess }) {
+// On desktop the card is phone-width and `accent` (the current card's colour)
+// fills the screen behind it. `shifted` moves the card left to make room for
+// the opened card's side panel.
+export default function Feed({
+  papers,
+  startId,
+  onActiveChange,
+  onOpen,
+  savedIds,
+  onToggleSave,
+  guesses,
+  onGuess,
+  accent,
+  shifted,
+  keysEnabled,
+}) {
   const ref = useRef(null)
+  // The card the last arrow press is heading to, so quick presses don't skip or stall.
+  const pending = useRef({ index: null, at: 0 })
+
+  // Arrow keys move to the next or previous card.
+  useEffect(() => {
+    if (!keysEnabled) return
+    const onKey = (e) => {
+      const step = STEPS[e.key]
+      if (!step || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+      if (e.target.closest?.('input, textarea, select, [contenteditable="true"], [role="tablist"]'))
+        return
+      const root = ref.current
+      if (!root) return
+      const cards = [...root.querySelectorAll('[data-paper-id]')]
+      const recent = pending.current.index !== null && performance.now() - pending.current.at < 600
+      const current = recent
+        ? pending.current.index
+        : cards.findLastIndex((card) => card.offsetTop <= root.scrollTop + 2)
+      const next = Math.min(cards.length - 1, Math.max(0, current + step))
+      e.preventDefault()
+      if (next === current) return
+      pending.current = { index: next, at: performance.now() }
+      const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+      root.scrollTo({ top: cards[next].offsetTop, behavior: reduce ? 'auto' : 'smooth' })
+      // If focus was on the card we left, bring it along so Tab continues from here.
+      if (root.contains(document.activeElement)) cards[next].focus({ preventScroll: true })
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [keysEnabled])
 
   // Coming back from Browse or Saved: start at the card you were last on.
   useLayoutEffect(() => {
@@ -32,7 +79,10 @@ export default function Feed({ papers, startId, onActiveChange, onOpen, savedIds
   return (
     <div
       ref={ref}
-      className="relative min-h-0 flex-1 snap-y snap-mandatory overflow-y-auto overscroll-contain"
+      className={`relative min-h-0 flex-1 snap-y snap-mandatory overflow-y-auto overscroll-contain transition-colors duration-300 desk:[scrollbar-width:none] ${
+        shifted ? 'desk:[&>article]:-translate-x-[228px]' : ''
+      }`}
+      style={{ background: accent }}
     >
       {papers.map((paper) => (
         <Card

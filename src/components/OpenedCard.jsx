@@ -18,7 +18,9 @@ function prefersReducedMotion() {
 
 // The opened card: slides up over the feed with three tabs.
 // Opens from "Tell me more". Closes with the X button or the Escape key.
-export default function OpenedCard({ paper, onClose, saved, onToggleSave }) {
+// On desktop it is a 440px panel instead: `placement` "beside" puts it to the right
+// of the For You card; "right" puts it at the right edge (over Browse and Saved).
+export default function OpenedCard({ paper, onClose, saved, onToggleSave, placement = 'beside' }) {
   const field = FIELDS[paper.family]
   const [tab, setTab] = useState('understand')
   const [closing, setClosing] = useState(false)
@@ -27,6 +29,7 @@ export default function OpenedCard({ paper, onClose, saved, onToggleSave }) {
   const tabsTopRef = useRef(null)
   const tabRefs = useRef({})
   const id = useId()
+  const dialogRef = useRef(null)
 
   // Slide down, then tell the parent to remove it.
   function requestClose() {
@@ -58,6 +61,16 @@ export default function OpenedCard({ paper, onClose, saved, onToggleSave }) {
     if (sheet && sheet.scrollTop > top) sheet.scrollTop = top
   }
 
+  // Desktop: a click outside the panel closes it.
+  // (The page behind is inert, so such clicks land on the page body.)
+  useEffect(() => {
+    const onPointer = (e) => {
+      if (dialogRef.current && !dialogRef.current.contains(e.target)) requestClose()
+    }
+    document.addEventListener('pointerdown', onPointer)
+    return () => document.removeEventListener('pointerdown', onPointer)
+  })
+
   // Arrow keys move between tabs, as screen reader users expect.
   function onTabKeyDown(e) {
     const i = TABS.findIndex((t) => t.id === tab)
@@ -75,10 +88,15 @@ export default function OpenedCard({ paper, onClose, saved, onToggleSave }) {
 
   return (
     <div
+      ref={dialogRef}
       role="dialog"
       aria-modal="true"
       aria-labelledby={`${id}-headline`}
-      className={`fixed inset-0 z-50 flex flex-col ${closing ? 'sheet-out' : 'sheet-in'}`}
+      className={`fixed inset-0 z-50 flex flex-col desk:top-14 desk:w-[440px] ${
+        placement === 'beside'
+          ? 'desk:right-auto desk:left-[calc(50%-2px)]'
+          : 'desk:left-auto desk:shadow-[-8px_0_32px_rgba(18,18,18,0.18)]'
+      } ${closing ? 'sheet-out' : 'sheet-in'}`}
       style={{ background: field?.color }}
     >
       {/* Colour strip with a small drawing and the close button */}

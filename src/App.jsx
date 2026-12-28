@@ -153,6 +153,9 @@ export default function App() {
               onToggleSave={toggleSave}
               guesses={guesses}
               onGuess={recordGuess}
+              accent={accent}
+              shifted={Boolean(openPaper)}
+              keysEnabled={!blocked}
             />
           </>
         )}
@@ -181,6 +184,7 @@ export default function App() {
           onClose={close}
           saved={savedIds.has(openPaper.id)}
           onToggleSave={toggleSave}
+          placement={view === 'foryou' ? 'beside' : 'right'}
         />
       )}
 
