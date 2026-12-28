@@ -10,8 +10,10 @@ const HERO = [
 ]
 
 // First-visit screen: pick the fields you're curious about.
-export default function Onboarding({ papers, onDone }) {
-  const [picked, setPicked] = useState([])
+// Also used later from Browse ("Change fields"): then it starts with the
+// current picks and has a Cancel button.
+export default function Onboarding({ papers, onDone, initialPicks = [], onCancel }) {
+  const [picked, setPicked] = useState(initialPicks)
   const byId = Object.fromEntries(papers.map((p) => [p.id, p]))
 
   function toggle(family) {
@@ -33,7 +35,8 @@ export default function Onboarding({ papers, onDone }) {
                 className="-ml-4 grid size-[84px] place-items-center rounded-full border-4 border-cream"
                 style={{ background: FIELDS[paper.family]?.color, transform: `rotate(${tilt}deg)` }}
               >
-                <img src={`/art/${id}.svg`} alt={paper.headline} className="h-12 w-auto" />
+                {/* Decorative: screen readers skip these. */}
+                <img src={`/art/${id}.svg`} alt="" className="h-12 w-auto" />
               </div>
             )
           })}
@@ -61,7 +64,10 @@ export default function Onboarding({ papers, onDone }) {
                   className="press inline-flex h-[46px] items-center gap-1.5 rounded-full border-2 border-ink px-4 text-[15px] font-semibold"
                   style={{ background: on ? field.color : 'transparent' }}
                 >
-                  {on && <TickIcon />}
+                  {/* The tick's space is always kept, so chips don't change size when picked. */}
+                  <span className={`flex ${on ? '' : 'invisible'}`}>
+                    <TickIcon />
+                  </span>
                   {field.label}
                 </button>
               </li>
@@ -76,6 +82,15 @@ export default function Onboarding({ papers, onDone }) {
         >
           Start reading
         </button>
+        {onCancel && (
+          <button
+            type="button"
+            onClick={onCancel}
+            className="mt-2 h-11 px-4 text-[15px] font-semibold underline underline-offset-4"
+          >
+            Cancel
+          </button>
+        )}
         <p className="mt-3 text-[13px] text-muted">
           No account needed. Your picks stay on this device.
         </p>

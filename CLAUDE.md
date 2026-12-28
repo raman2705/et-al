@@ -18,7 +18,8 @@ Goal: a polished public MVP for a product portfolio, built in about 2 days.
 
 - Do **one ticket at a time** from the build order at the bottom. Stop after each one and wait for me.
 - When you stop, tell me in **3 plain lines** what you changed and **what to look at** in the browser. I'm learning as we go, so no unexplained jargon.
-- Commit after each ticket (`T3: opened card`). Push only when I ask.
+- Commit after each ticket (`T3: opened card`), then push to GitHub at the end of every ticket without asking.
+- When telling me what to look at, point me only to the live Vercel link (https://et-al-cyan.vercel.app), never to local addresses such as localhost.
 - Ask before adding any new dependency.
 - If something is unclear, make the simplest reasonable call and tell me which call you made.
 
